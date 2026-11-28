@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-11-28T12:58:01Z",
+ "generated_at": "2026-11-28T16:24:19Z",
  "featured": null,
  "latest_tickers": [
   "TEAM",
@@ -14,6 +14,48 @@
   "VZ"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/beta-technologies-director-stone-bought-100000-shares",
+   "title": "A BETA director bought 100,000 shares in three days. The filing came the same day.",
+   "subtitle": "Michael Robert Stone paid $1,601,932 for BETA Technologies (BETA) Class A stock through Ptolemy Capital, LLC, at weighted average prices from $15.7406 to $17.053, with no trading plan marked.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "BETA"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 70,
+   "impact_reason": "open-market buy of $1,601,932",
+   "search_text": "A BETA director bought 100,000 shares in three days. The filing came the same day. BETA BETA Technologies, Inc. Stone Michael Robert",
+   "reviewed_at": "2026-11-28T12:58:01Z",
+   "published_at": "2026-11-28T16:25:26Z",
+   "published_at_et": "Nov. 28, 2026, 11:25 a.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/ambev-director-sold-3-million-shares-whole-stake",
+   "title": "Ambev director sold 3 million shares in two days. That was the whole stake.",
+   "subtitle": "Moreira Ricardo Manuel Frangatos Pires sold 3,000,000 Ambev (ABEV) shares for $8,180,000 at $2.68 to $2.73, and reports zero shares left.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "ABEV"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 55,
+   "impact_reason": "discretionary sale of $8,180,000",
+   "search_text": "Ambev director sold 3 million shares in two days. That was the whole stake. ABEV AMBEV S.A. Moreira Ricardo Manuel Frangatos Pires",
+   "reviewed_at": "2026-11-28T12:54:43Z",
+   "published_at": "2026-11-28T16:25:20Z",
+   "published_at_et": "Nov. 28, 2026, 11:25 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/roivant-president-torti-sold-700000-shares-10b5-1-plan",
    "title": "Roivant's president sold 700,000 shares. A plan set in August picked the day.",
