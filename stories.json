@@ -1,19 +1,50 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-11-30T04:25:25Z",
+ "generated_at": "2026-11-30T10:24:40Z",
  "featured": null,
  "latest_tickers": [
+  "NVDA",
+  "MU",
+  "AMD",
+  "DELL",
+  "AAPL",
+  "SPCX",
   "TEAM",
-  "CMCSA",
-  "HPQ",
-  "MDT",
-  "MDLZ",
-  "PEP",
-  "PG",
-  "VZ"
+  "CMCSA"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/wsb-vs-insiders-2026-11-29",
+   "title": "NVIDIA led r/wallstreetbets with 3,343 mentions, Nov. 23 to 29. Its insiders sold $972.1 million in 90 days and bought nothing.",
+   "subtitle": "WSB vs. Insiders: the 8 most-mentioned tickers on r/wallstreetbets, Nov. 23 to 29, each against 90 days of insider filings (Form 4).",
+   "tags": [
+    "Reddit WSB",
+    "WSB vs. Insiders",
+    "NVDA",
+    "MU",
+    "AMD"
+   ],
+   "category": "Reddit WSB",
+   "tickers": [
+    "NVDA",
+    "MU",
+    "AMD",
+    "SNDK",
+    "DELL",
+    "AAPL",
+    "NBIS",
+    "SPCX"
+   ],
+   "signal": "Weekly ledger",
+   "impact_score": 68,
+   "impact_reason": "weekly WSB vs. Insiders table",
+   "search_text": "NVIDIA led r/wallstreetbets with 3,343 mentions, Nov. 23 to 29. Its insiders sold $972.1 million in 90 days and bought nothing. NVDA MU AMD SNDK DELL AAPL NBIS SPCX",
+   "reviewed_at": "2026-11-30T04:25:25Z",
+   "published_at": "2026-11-30T10:25:42Z",
+   "published_at_et": "Nov. 30, 2026, 5:25 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/beta-technologies-director-stone-bought-100000-shares",
    "title": "A BETA director bought 100,000 shares in three days. The filing came the same day.",
