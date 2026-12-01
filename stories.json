@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-01T21:24:32Z",
+ "generated_at": "2026-12-01T22:25:28Z",
  "featured": {
   "url": "https://www.marketspill.com/p/global-net-lease-gnl-eight-insider-buys-monahan-director",
   "title": "Eight Global Net Lease insiders bought shares in nine days. A director's is the latest.",
@@ -35,6 +35,27 @@
   "SPCX"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/encompass-health-cfo-coltharp-sold-87332-shares",
+   "title": "Encompass Health's CFO sold 87,332 shares in one day. Two trusts did most of the selling.",
+   "subtitle": "Douglas E. Coltharp exercised 29,196 options at $35.06 and sold 87,332 Encompass Health (EHC) shares at about $137 on Nov. 30, for $11,983,093.69, with no trading plan marked.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "EHC"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 65,
+   "impact_reason": "discretionary sale of $11,983,094",
+   "search_text": "Encompass Health's CFO sold 87,332 shares in one day. Two trusts did most of the selling. EHC Encompass Health Corp COLTHARP DOUGLAS E",
+   "reviewed_at": "2026-12-01T20:26:20Z",
+   "published_at": "2026-12-01T21:36:00Z",
+   "published_at_et": "Dec. 1, 2026, 4:36 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/nvidia-nvda-wallstreetbets-mentions-553",
    "title": "Nvidia drew 553 WallStreetBets mentions in 24 hours, 3.3 times a mostly weekend window.",
