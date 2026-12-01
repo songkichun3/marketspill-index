@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-01T13:24:52Z",
+ "generated_at": "2026-12-01T14:24:22Z",
  "featured": {
   "url": "https://www.marketspill.com/p/global-net-lease-gnl-eight-insider-buys-monahan-director",
   "title": "Eight Global Net Lease insiders bought shares in nine days. A director's is the latest.",
@@ -25,9 +25,9 @@
   "updated_at": null
  },
  "latest_tickers": [
+  "NVDA",
   "ANF",
   "HOOD",
-  "NVDA",
   "MU",
   "AMD",
   "DELL",
@@ -35,6 +35,28 @@
   "SPCX"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/nvidia-nvda-wallstreetbets-mentions-553",
+   "title": "Nvidia drew 553 WallStreetBets mentions in 24 hours, 3.3 times a mostly weekend window.",
+   "subtitle": "Nvidia (NVDA) held the No. 1 spot on r/wallstreetbets on both readings; the earlier count of 168 covered 17 weekend hours.",
+   "tags": [
+    "Reddit WSB",
+    "WSB Trending",
+    "NVDA"
+   ],
+   "category": "Reddit WSB",
+   "tickers": [
+    "NVDA"
+   ],
+   "signal": "Attention spike",
+   "impact_score": 30,
+   "impact_reason": "attention spike",
+   "search_text": "Nvidia drew 553 WallStreetBets mentions in 24 hours, 3.3 times a mostly weekend window. NVDA NVIDIA",
+   "reviewed_at": "2026-12-01T12:29:17Z",
+   "published_at": "2026-12-01T13:37:00Z",
+   "published_at_et": "Dec. 1, 2026, 8:37 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/gallagher-ajg-general-counsel-sold-17630-shares",
    "title": "Gallagher's general counsel exercised options and sold 17,630 shares at $290 the same day.",
