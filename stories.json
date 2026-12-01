@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-01T01:26:38Z",
+ "generated_at": "2026-12-01T03:24:29Z",
  "featured": {
   "url": "https://www.marketspill.com/p/global-net-lease-gnl-eight-insider-buys-monahan-director",
   "title": "Eight Global Net Lease insiders bought shares in nine days. A director's is the latest.",
@@ -25,16 +25,37 @@
   "updated_at": null
  },
  "latest_tickers": [
+  "ANF",
   "HOOD",
   "NVDA",
   "MU",
   "AMD",
   "DELL",
   "AAPL",
-  "SPCX",
-  "TEAM"
+  "SPCX"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/abercrombie-anf-desai-sold-20276-shares",
+   "title": "Abercrombie & Fitch's tech chief sold 20,276 shares at $180.00, a fifth of his stake.",
+   "subtitle": "Samir Desai, EVP and chief digital and tech officer at Abercrombie & Fitch (ANF), reported a $3,649,680 open-market sale on Nov. 27; the Form 4 arrived Nov. 30, one business day later, with no trading plan marked.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "ANF"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 55,
+   "impact_reason": "discretionary sale of $3,649,680",
+   "search_text": "Abercrombie & Fitch's tech chief sold 20,276 shares at $180.00, a fifth of his stake. ANF ABERCROMBIE & FITCH CO /DE/ Desai Samir",
+   "reviewed_at": "2026-12-01T01:26:38Z",
+   "published_at": "2026-12-01T02:35:00Z",
+   "published_at_et": "Nov. 30, 2026, 9:35 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/energy-transfer-kelcy-warren-bought-1-million-units",
    "title": "Kelcy Warren bought 1 million Energy Transfer (ET) units for $18.8 million.",
