@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-11-30T23:22:03Z",
+ "generated_at": "2026-12-01T01:26:38Z",
  "featured": {
   "url": "https://www.marketspill.com/p/global-net-lease-gnl-eight-insider-buys-monahan-director",
   "title": "Eight Global Net Lease insiders bought shares in nine days. A director's is the latest.",
@@ -25,16 +25,59 @@
   "updated_at": null
  },
  "latest_tickers": [
+  "HOOD",
   "NVDA",
   "MU",
   "AMD",
   "DELL",
   "AAPL",
   "SPCX",
-  "TEAM",
-  "CMCSA"
+  "TEAM"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/energy-transfer-kelcy-warren-bought-1-million-units",
+   "title": "Kelcy Warren bought 1 million Energy Transfer (ET) units for $18.8 million.",
+   "subtitle": "A partnership he owns picked up 400,000 units on Nov. 25 and 600,000 on Nov. 27 at weighted averages of $18.63 and $18.94, and the Form 4 landed one business day later.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "ET"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 70,
+   "impact_reason": "open-market buy of $18,816,000",
+   "search_text": "Kelcy Warren bought 1 million Energy Transfer (ET) units for $18.8 million. ET Energy Transfer LP WARREN KELCY L",
+   "reviewed_at": "2026-11-30T22:29:07Z",
+   "published_at": "2026-11-30T23:57:00Z",
+   "published_at_et": "Nov. 30, 2026, 6:57 p.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/robinhood-hood-meyer-bullfrog-240500-share-buy",
+   "title": "A Robinhood director's fund bought 240,500 shares for about $15 million.",
+   "subtitle": "Bullfrog Capital, L.P. paid $14,996,970.46 for Robinhood (HOOD) Class A stock on Nov. 25, a 3% top-up on the 8,005,784 shares Malka Meyer reported before the buy, and the report was filed two business days later.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys",
+    "HOOD"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "HOOD"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 70,
+   "impact_reason": "open-market buy of $14,996,970",
+   "search_text": "A Robinhood director's fund bought 240,500 shares for about $15 million. HOOD Robinhood Markets, Inc. Malka Meyer",
+   "reviewed_at": "2026-11-30T22:27:09Z",
+   "published_at": "2026-11-30T23:37:00Z",
+   "published_at_et": "Nov. 30, 2026, 6:37 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/eaton-insider-trabacchin-bought-1650-shares",
    "title": "An Eaton insider bought 1,650 shares for $504,256.50. Before that, the filing shows zero.",
