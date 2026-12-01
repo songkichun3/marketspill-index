@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-01T11:28:53Z",
+ "generated_at": "2026-12-01T12:29:17Z",
  "featured": {
   "url": "https://www.marketspill.com/p/global-net-lease-gnl-eight-insider-buys-monahan-director",
   "title": "Eight Global Net Lease insiders bought shares in nine days. A director's is the latest.",
@@ -35,6 +35,49 @@
   "SPCX"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/gallagher-ajg-general-counsel-sold-17630-shares",
+   "title": "Gallagher's general counsel exercised options and sold 17,630 shares at $290 the same day.",
+   "subtitle": "Walter D. Bay, general counsel of Arthur J. Gallagher (AJG), exercised an option at $86.17 and sold the stock for $5,112,700 on Nov. 25; the insider filing (Form 4) reached the SEC two business days later.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales",
+    "AJG"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "AJG"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 55,
+   "impact_reason": "discretionary sale of $5,112,700",
+   "search_text": "Gallagher's general counsel exercised options and sold 17,630 shares at $290 the same day. AJG Arthur J. Gallagher & Co. Bay Walter D.",
+   "reviewed_at": "2026-12-01T11:28:53Z",
+   "published_at": "2026-12-01T12:56:40Z",
+   "published_at_et": "Dec. 1, 2026, 7:56 a.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/yum-china-director-dimitrief-bought-3809-shares",
+   "title": "A Yum China director bought 3,809 shares in two days, a 43.8% top-up to his stake.",
+   "subtitle": "Director Alexander Dimitrief paid about $201,621 for Yum China (YUMC) stock at $52.68 to $53.065 a share on Nov. 27 and Nov. 30, 2026, and filed the next morning.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "YUMC"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 60,
+   "impact_reason": "open-market buy of $201,621",
+   "search_text": "A Yum China director bought 3,809 shares in two days, a 43.8% top-up to his stake. YUMC Yum China Holdings, Inc. DIMITRIEF ALEXANDER",
+   "reviewed_at": "2026-12-01T11:26:39Z",
+   "published_at": "2026-12-01T12:36:30Z",
+   "published_at_et": "Dec. 1, 2026, 7:36 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/abercrombie-anf-desai-sold-20276-shares",
    "title": "Abercrombie & Fitch's tech chief sold 20,276 shares at $180.00, a fifth of his stake.",
