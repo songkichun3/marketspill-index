@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-02T02:06:48Z",
+ "generated_at": "2026-12-02T03:24:29Z",
  "featured": {
   "url": "https://www.marketspill.com/p/global-net-lease-gnl-eight-insider-buys-monahan-director",
   "title": "Eight Global Net Lease insiders bought shares in nine days. A director's is the latest.",
@@ -35,6 +35,28 @@
   "SPCX"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/cerebras-director-susan-lior-planned-sale-125571-shares",
+   "title": "Cerebras director sold 125,571 shares in a day. A plan from August set the terms.",
+   "subtitle": "Susan Lior, a director at Cerebras Systems (CBRS), sold $11.6 million of Class A stock in 14 lots on Nov. 27 at weighted averages of $89.09 to $94.57, and the filing landed two business days later.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales",
+    "CBRS"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "CBRS"
+   ],
+   "signal": "Planned sale (10b5-1)",
+   "impact_score": 40,
+   "impact_reason": "planned sale",
+   "search_text": "Cerebras director sold 125,571 shares in a day. A plan from August set the terms. CBRS Cerebras Systems Inc. Susan Lior",
+   "reviewed_at": "2026-12-02T01:27:06Z",
+   "published_at": "2026-12-02T02:36:00Z",
+   "published_at_et": "Dec. 1, 2026, 9:36 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/encompass-health-cfo-coltharp-sold-87332-shares",
    "title": "Encompass Health's CFO sold 87,332 shares in one day. Two trusts did most of the selling.",
