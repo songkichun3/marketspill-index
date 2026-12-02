@@ -1,8 +1,28 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-02T12:24:56Z",
- "featured": null,
+ "generated_at": "2026-12-02T13:24:43Z",
+ "featured": {
+  "url": "https://www.marketspill.com/p/applied-digital-director-bought-20000-shares-cluster",
+  "title": "A director bought 20,000 shares three days after the president bought 75,000.",
+  "subtitle": "Applied Digital (APLD) director Douglas S. Miller paid $275,800 on Nov. 30; President Zhang Jason Gechen's Nov. 27 buy came to $968,250.",
+  "tags": [
+   "SEC Insiders",
+   "Insider Buys"
+  ],
+  "category": "SEC Insiders",
+  "tickers": [
+   "APLD"
+  ],
+  "signal": "Discretionary buy",
+  "impact_score": 85,
+  "impact_reason": "cluster buying",
+  "search_text": "A director bought 20,000 shares three days after the president bought 75,000. APLD Applied Digital Corp. MILLER DOUGLAS S",
+  "reviewed_at": "2026-12-02T11:28:33Z",
+  "published_at": "2026-12-02T12:56:15Z",
+  "published_at_et": "Dec. 2, 2026, 7:56 a.m. ET",
+  "updated_at": null
+ },
  "latest_tickers": [
   "NVDA",
   "ANF",
@@ -14,6 +34,70 @@
   "SPCX"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/marvell-mrvl-wallstreetbets-mentions-156",
+   "title": "156 Marvell mentions on WallStreetBets in a day, up from 10.",
+   "subtitle": "Marvell Technology Group (MRVL) climbed from rank 36 to rank 3 on the ApeWisdom tracker, with 364 upvotes behind the 156 mentions.",
+   "tags": [
+    "Reddit WSB",
+    "WSB Trending",
+    "MRVL"
+   ],
+   "category": "Reddit WSB",
+   "tickers": [
+    "MRVL"
+   ],
+   "signal": "Attention spike",
+   "impact_score": 30,
+   "impact_reason": "attention spike",
+   "search_text": "156 Marvell mentions on WallStreetBets in a day, up from 10. MRVL Marvell Technology Group",
+   "reviewed_at": "2026-12-02T11:30:25Z",
+   "published_at": "2026-12-02T13:25:46Z",
+   "published_at_et": "Dec. 2, 2026, 8:25 a.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/applied-digital-director-bought-20000-shares-cluster",
+   "title": "A director bought 20,000 shares three days after the president bought 75,000.",
+   "subtitle": "Applied Digital (APLD) director Douglas S. Miller paid $275,800 on Nov. 30; President Zhang Jason Gechen's Nov. 27 buy came to $968,250.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "APLD"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 85,
+   "impact_reason": "cluster buying",
+   "search_text": "A director bought 20,000 shares three days after the president bought 75,000. APLD Applied Digital Corp. MILLER DOUGLAS S",
+   "reviewed_at": "2026-12-02T11:28:33Z",
+   "published_at": "2026-12-02T12:56:15Z",
+   "published_at_et": "Dec. 2, 2026, 7:56 a.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/bentley-systems-bsy-gregory-bentley-planned-sale-427494-shares",
+   "title": "Gregory Bentley sold 427,494 Bentley Systems shares. An August plan picked the days.",
+   "subtitle": "Three sales on Nov. 27 and Nov. 30 totaled about $18.3 million, a 5.5% trim of the Class B stake he held before, and the Bentley Systems (BSY) filing landed one business day after the last trade.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "BSY"
+   ],
+   "signal": "Planned sale (10b5-1)",
+   "impact_score": 40,
+   "impact_reason": "planned sale",
+   "search_text": "Gregory Bentley sold 427,494 Bentley Systems shares. An August plan picked the days. BSY BENTLEY SYSTEMS INC BENTLEY GREGORY S",
+   "reviewed_at": "2026-12-02T11:26:07Z",
+   "published_at": "2026-12-02T12:36:15Z",
+   "published_at_et": "Dec. 2, 2026, 7:36 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/cerebras-director-susan-lior-planned-sale-125571-shares",
    "title": "Cerebras director sold 125,571 shares in a day. A plan from August set the terms.",
