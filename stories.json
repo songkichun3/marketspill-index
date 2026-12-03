@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-03T18:25:00Z",
+ "generated_at": "2026-12-03T19:25:10Z",
  "featured": {
   "url": "https://www.marketspill.com/p/ies-holdings-director-spouse-buys-2500-shares-ceo-cluster",
   "title": "A director's spouse bought 2,500 IES Holdings shares. The CEO bought 247 six days earlier.",
@@ -35,6 +35,27 @@
   "JPM"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/sony-nishino-sold-88500-shares-after-rsu-vesting",
+   "title": "Hideaki Nishino sold all 88,500 Sony shares within two days of their Dec. 1 vesting.",
+   "subtitle": "Two sales at $26.65 and $26.92 brought in $2.37 million at Sony (SONY); the first, 46,651 shares, is footnoted as a tax sale run by the company.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "SONY"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 55,
+   "impact_reason": "discretionary sale of $2,369,824",
+   "search_text": "Hideaki Nishino sold all 88,500 Sony shares within two days of their Dec. 1 vesting. SONY Sony Group Corp Hideaki Nishino",
+   "reviewed_at": "2026-12-03T17:27:02Z",
+   "published_at": "2026-12-03T19:26:11Z",
+   "published_at_et": "Dec. 3, 2026, 2:26 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/ies-holdings-director-spouse-buys-2500-shares-ceo-cluster",
    "title": "A director's spouse bought 2,500 IES Holdings shares. The CEO bought 247 six days earlier.",
