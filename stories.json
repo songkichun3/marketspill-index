@@ -1,10 +1,10 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-03T03:26:48Z",
+ "generated_at": "2026-12-03T06:24:15Z",
  "featured": {
   "url": "https://www.marketspill.com/p/keating-67-trades-one-ira-679-days-late",
-  "title": "Rep. William R. Keating reported 67 trades from one IRA. The oldest was 679 days late.",
+  "title": "Rep. William R. Keating reported 67 trades from one IRA. The oldest was 679 days old.",
   "subtitle": "The Dec. 1 House report lists 42 stock rows, including Alphabet (GOOGL), Amazon (AMZN) and JPMorgan Chase (JPM) sales of $15,001 to $50,000 each, plus four 2025 trades filed past the 45-day STOCK Act line.",
   "tags": [
    "Congress",
@@ -58,26 +58,47 @@
   "signal": "Mixed buys and sales",
   "impact_score": 100,
   "impact_reason": "filed 679 days after the trade",
-  "search_text": "Rep. William R. Keating reported 67 trades from one IRA. The oldest was 679 days late. ACN GOOGL AMZN AMH ARMK AZO BJ CACI CDW CSGP FISV ICE INTU ISRG J JPM KKR KLAC LIN LOW MA MCK MRK MSFT MCO NOC PANW PEP PNC PG QCOM NOW TMO TJX TDG URI UNH VEEV VRTX William R. Keating",
+  "search_text": "Rep. William R. Keating reported 67 trades from one IRA. The oldest was 679 days old. ACN GOOGL AMZN AMH ARMK AZO BJ CACI CDW CSGP FISV ICE INTU ISRG J JPM KKR KLAC LIN LOW MA MCK MRK MSFT MCO NOC PANW PEP PNC PG QCOM NOW TMO TJX TDG URI UNH VEEV VRTX William R. Keating",
   "reviewed_at": "2026-12-02T22:38:42Z",
   "published_at": "2026-12-03T01:25:25Z",
   "published_at_et": "Dec. 2, 2026, 8:25 p.m. ET",
-  "updated_at": null
+  "updated_at": "2026-12-03T03:58:11Z"
  },
  "latest_tickers": [
+  "GILD",
   "GOOGL",
   "AMZN",
   "BJ",
   "ICE",
   "INTU",
   "ISRG",
-  "JPM",
-  "KKR"
+  "JPM"
  ],
  "stories": [
   {
+   "url": "https://www.marketspill.com/p/gilead-cfo-dickinson-planned-sale-188582-shares",
+   "title": "Gilead's CFO sold 188,582 shares for $32.9 million under a plan set in August.",
+   "subtitle": "Andrew D. Dickinson exercised options at $57.92 to $79.50 and sold the same 188,582 Gilead (GILD) shares on Dec. 1 between $173.60 and $175.75, 54.4% of the common stake he held before the trade.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "GILD"
+   ],
+   "signal": "Planned sale (10b5-1)",
+   "impact_score": 40,
+   "impact_reason": "planned sale",
+   "search_text": "Gilead's CFO sold 188,582 shares for $32.9 million under a plan set in August. GILD GILEAD SCIENCES, INC. Dickinson Andrew D",
+   "reviewed_at": "2026-12-03T03:26:48Z",
+   "published_at": "2026-12-03T06:25:16Z",
+   "published_at_et": "Dec. 3, 2026, 1:25 a.m. ET",
+   "updated_at": null
+  },
+  {
    "url": "https://www.marketspill.com/p/keating-67-trades-one-ira-679-days-late",
-   "title": "Rep. William R. Keating reported 67 trades from one IRA. The oldest was 679 days late.",
+   "title": "Rep. William R. Keating reported 67 trades from one IRA. The oldest was 679 days old.",
    "subtitle": "The Dec. 1 House report lists 42 stock rows, including Alphabet (GOOGL), Amazon (AMZN) and JPMorgan Chase (JPM) sales of $15,001 to $50,000 each, plus four 2025 trades filed past the 45-day STOCK Act line.",
    "tags": [
     "Congress",
@@ -131,11 +152,11 @@
    "signal": "Mixed buys and sales",
    "impact_score": 100,
    "impact_reason": "filed 679 days after the trade",
-   "search_text": "Rep. William R. Keating reported 67 trades from one IRA. The oldest was 679 days late. ACN GOOGL AMZN AMH ARMK AZO BJ CACI CDW CSGP FISV ICE INTU ISRG J JPM KKR KLAC LIN LOW MA MCK MRK MSFT MCO NOC PANW PEP PNC PG QCOM NOW TMO TJX TDG URI UNH VEEV VRTX William R. Keating",
+   "search_text": "Rep. William R. Keating reported 67 trades from one IRA. The oldest was 679 days old. ACN GOOGL AMZN AMH ARMK AZO BJ CACI CDW CSGP FISV ICE INTU ISRG J JPM KKR KLAC LIN LOW MA MCK MRK MSFT MCO NOC PANW PEP PNC PG QCOM NOW TMO TJX TDG URI UNH VEEV VRTX William R. Keating",
    "reviewed_at": "2026-12-02T22:38:42Z",
    "published_at": "2026-12-03T01:25:25Z",
    "published_at_et": "Dec. 2, 2026, 8:25 p.m. ET",
-   "updated_at": null
+   "updated_at": "2026-12-03T03:58:11Z"
   },
   {
    "url": "https://www.marketspill.com/p/marvell-mrvl-wallstreetbets-mentions-156",
@@ -204,7 +225,7 @@
   {
    "url": "https://www.marketspill.com/p/cerebras-director-susan-lior-planned-sale-125571-shares",
    "title": "Cerebras director sold 125,571 shares in a day. A plan from August set the terms.",
-   "subtitle": "Susan Lior, a director at Cerebras Systems (CBRS), sold $11.6 million of Class A stock in 14 lots on Nov. 27 at weighted averages of $89.09 to $94.57, and the filing landed two business days later.",
+   "subtitle": "Lior Susan, a director at Cerebras Systems (CBRS), sold $11.6 million of Class A stock in 14 lots on Nov. 27 at weighted averages of $89.09 to $94.57, and the filing landed two business days later.",
    "tags": [
     "SEC Insiders",
     "Executive Sales",
@@ -221,7 +242,7 @@
    "reviewed_at": "2026-12-02T01:27:06Z",
    "published_at": "2026-12-02T02:36:00Z",
    "published_at_et": "Dec. 1, 2026, 9:36 p.m. ET",
-   "updated_at": null
+   "updated_at": "2026-12-03T04:07:32Z"
   },
   {
    "url": "https://www.marketspill.com/p/encompass-health-cfo-coltharp-sold-87332-shares",
@@ -354,7 +375,7 @@
   {
    "url": "https://www.marketspill.com/p/robinhood-hood-meyer-bullfrog-240500-share-buy",
    "title": "A Robinhood director's fund bought 240,500 shares for about $15 million.",
-   "subtitle": "Bullfrog Capital, L.P. paid $14,996,970.46 for Robinhood (HOOD) Class A stock on Nov. 25, a 3% top-up on the 8,005,784 shares Malka Meyer reported before the buy, and the report was filed two business days later.",
+   "subtitle": "Bullfrog Capital, L.P. paid $14,996,970.46 for Robinhood (HOOD) Class A stock on Nov. 25, a 3% top-up on the 8,005,784 shares Meyer Malka reported before the buy, and the report was filed two business days later.",
    "tags": [
     "SEC Insiders",
     "Insider Buys",
@@ -371,7 +392,7 @@
    "reviewed_at": "2026-11-30T22:27:09Z",
    "published_at": "2026-11-30T23:37:00Z",
    "published_at_et": "Nov. 30, 2026, 6:37 p.m. ET",
-   "updated_at": null
+   "updated_at": "2026-12-03T04:04:32Z"
   },
   {
    "url": "https://www.marketspill.com/p/eaton-insider-trabacchin-bought-1650-shares",
@@ -494,7 +515,7 @@
   {
    "url": "https://www.marketspill.com/p/ambev-director-sold-3-million-shares-whole-stake",
    "title": "Ambev director sold 3 million shares in two days. That was the whole stake.",
-   "subtitle": "Moreira Ricardo Manuel Frangatos Pires sold 3,000,000 Ambev (ABEV) shares for $8,180,000 at $2.68 to $2.73, and reports zero shares left.",
+   "subtitle": "Ricardo Manuel Frangatos Pires Moreira sold 3,000,000 Ambev (ABEV) shares for $8,180,000 at $2.68 to $2.73, and reports zero shares left.",
    "tags": [
     "SEC Insiders",
     "Executive Sales"
@@ -510,7 +531,7 @@
    "reviewed_at": "2026-11-28T12:54:43Z",
    "published_at": "2026-11-28T16:25:20Z",
    "published_at_et": "Nov. 28, 2026, 11:25 a.m. ET",
-   "updated_at": null
+   "updated_at": "2026-12-03T04:07:32Z"
   },
   {
    "url": "https://www.marketspill.com/p/roivant-president-torti-sold-700000-shares-10b5-1-plan",
@@ -1514,7 +1535,7 @@
   },
   {
    "url": "https://www.marketspill.com/p/target-tgt-lee-james-sold-17401-shares",
-   "title": "Lee James sold 17,401 Target shares. The filing arrived the next business day.",
+   "title": "James Lee sold 17,401 Target shares. The filing arrived the next business day.",
    "subtitle": "The Target (TGT) executive officer sold $2,890,629.76 of stock on Nov. 19, a 20.8% trim of the 83,823 shares held before the sale.",
    "tags": [
     "SEC Insiders",
@@ -1527,11 +1548,11 @@
    "signal": "Discretionary sale",
    "impact_score": 55,
    "impact_reason": "discretionary sale of $2,890,630",
-   "search_text": "Lee James sold 17,401 Target shares. The filing arrived the next business day. TGT TARGET CORP Lee James",
+   "search_text": "James Lee sold 17,401 Target shares. The filing arrived the next business day. TGT TARGET CORP Lee James",
    "reviewed_at": "2026-11-20T21:27:13Z",
    "published_at": "2026-11-20T23:30:43Z",
    "published_at_et": "Nov. 20, 2026, 6:30 p.m. ET",
-   "updated_at": null
+   "updated_at": "2026-12-03T04:07:32Z"
   },
   {
    "url": "https://www.marketspill.com/p/fortress-biotech-ceo-rosenwald-open-market-buy-cfo-cluster",
@@ -1996,7 +2017,7 @@
   {
    "url": "https://www.marketspill.com/p/hallador-hrng-director-bought-100000-shares",
    "title": "Hallador Energy (HRNG) director bought 100,000 shares, a 23% top-up on his stake.",
-   "subtitle": "Wesley Charles Ray IV paid $1,069,710, or $10.6971 a share, on Nov. 13; the Form 4 arrived Nov. 17, inside the two-business-day deadline.",
+   "subtitle": "Charles R. Wesley IV paid $1,069,710, or $10.6971 a share, on Nov. 13; the Form 4 arrived Nov. 17, inside the two-business-day deadline.",
    "tags": [
     "SEC Insiders",
     "Insider Buys"
@@ -2012,7 +2033,7 @@
    "reviewed_at": "2026-11-17T19:11:20Z",
    "published_at": "2026-11-18T02:28:48Z",
    "published_at_et": "Nov. 17, 2026, 9:28 p.m. ET",
-   "updated_at": null
+   "updated_at": "2026-12-03T04:07:32Z"
   },
   {
    "url": "https://www.marketspill.com/p/magnachip-ceo-buys-90000-shares-director-cluster",
@@ -2298,7 +2319,7 @@
   {
    "url": "https://www.marketspill.com/p/ebay-chief-people-officer-sells-31000-shares",
    "title": "eBay's chief people officer exercised 31,000 options and sold all 31,000 the same day.",
-   "subtitle": "The Nov. 11, 2026 sale at $123.37 grossed $3,824,470 and left Boone Cornelius with 74,702 eBay (EBAY) shares held outright.",
+   "subtitle": "The Nov. 11, 2026 sale at $123.37 grossed $3,824,470 and left Cornelius Boone with 74,702 eBay (EBAY) shares held outright.",
    "tags": [
     "SEC Insiders",
     "Executive Sales"
@@ -2314,7 +2335,7 @@
    "reviewed_at": "2026-11-13T17:43:31Z",
    "published_at": "2026-11-13T18:36:00Z",
    "published_at_et": "Nov. 13, 2026, 1:36 p.m. ET",
-   "updated_at": null
+   "updated_at": "2026-12-03T04:07:32Z"
   },
   {
    "url": "https://www.marketspill.com/p/microsoft-msft-wallstreetbets-mentions-330",
@@ -3511,7 +3532,7 @@
   },
   {
    "url": "https://www.marketspill.com/p/scorpio-tankers-vp-filippo-sold-135100-shares",
-   "title": "Scorpio Tankers VP Lauro Filippo sold 135,100 shares in a day. The rest are unvested.",
+   "title": "Scorpio Tankers VP Filippo Lauro sold 135,100 shares in a day. The rest are unvested.",
    "subtitle": "Three open-market sales at Scorpio Tankers (STNG) brought in $12,492,628.79 at $92.22 to $92.62 a share, a 22.4% trim of a 603,850-share stake.",
    "tags": [
     "SEC Insiders",
@@ -3524,11 +3545,11 @@
    "signal": "Discretionary sale",
    "impact_score": 65,
    "impact_reason": "discretionary sale of $12,492,629",
-   "search_text": "Scorpio Tankers VP Lauro Filippo sold 135,100 shares in a day. The rest are unvested. STNG Scorpio Tankers Inc. Lauro Filippo",
+   "search_text": "Scorpio Tankers VP Filippo Lauro sold 135,100 shares in a day. The rest are unvested. STNG Scorpio Tankers Inc. Lauro Filippo",
    "reviewed_at": "2026-11-02T13:11:27Z",
    "published_at": "2026-11-02T14:00:00Z",
    "published_at_et": "Nov. 2, 2026, 9 a.m. ET",
-   "updated_at": null
+   "updated_at": "2026-12-03T04:07:32Z"
   },
   {
    "url": "https://www.marketspill.com/p/wsb-vs-insiders-2026-11-01",
