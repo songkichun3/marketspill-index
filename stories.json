@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-03T21:27:37Z",
+ "generated_at": "2026-12-03T22:24:41Z",
  "featured": {
   "url": "https://www.marketspill.com/p/ies-holdings-director-spouse-buys-2500-shares-ceo-cluster",
   "title": "A director's spouse bought 2,500 IES Holdings shares. The CEO bought 247 six days earlier.",
@@ -35,6 +35,27 @@
   "JPM"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/motorola-solutions-msi-ceo-brown-option-exercise-sale",
+   "title": "Motorola Solutions' CEO exercised 35,000 options at $81.37 and sold for $19.2 million.",
+   "subtitle": "Gregory Q. Brown's Dec. 1 sale went off in nine lots at weighted averages of $543.04 to $550.75 a share, the Motorola Solutions (MSI) filing says.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "MSI"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 65,
+   "impact_reason": "discretionary sale of $19,199,340",
+   "search_text": "Motorola Solutions' CEO exercised 35,000 options at $81.37 and sold for $19.2 million. MSI Motorola Solutions, Inc. Gregory Q. Brown",
+   "reviewed_at": "2026-12-03T21:27:37Z",
+   "published_at": "2026-12-03T22:36:00Z",
+   "published_at_et": "Dec. 3, 2026, 5:36 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/sony-nishino-sold-88500-shares-after-rsu-vesting",
    "title": "Hideaki Nishino sold all 88,500 Sony shares within two days of their Dec. 1 vesting.",
