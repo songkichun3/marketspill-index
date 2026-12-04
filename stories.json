@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-04T01:26:32Z",
+ "generated_at": "2026-12-04T03:24:31Z",
  "featured": {
   "url": "https://www.marketspill.com/p/ies-holdings-director-spouse-buys-2500-shares-ceo-cluster",
   "title": "A director's spouse bought 2,500 IES Holdings shares. The CEO bought 247 six days earlier.",
@@ -25,16 +25,38 @@
   "updated_at": null
  },
  "latest_tickers": [
+  "PLTR",
   "GILD",
   "GOOGL",
   "AMZN",
   "BJ",
   "ICE",
   "INTU",
-  "ISRG",
-  "JPM"
+  "ISRG"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/palantir-sankar-sold-115320-shares-planned-sale",
+   "title": "Palantir's Shyam Sankar sold 115,320 shares for $20.2 million under an August plan.",
+   "subtitle": "The Dec. 1 sale of Palantir (PLTR) stock went at $174.94 to $175.45 a share, and the Form 4 arrived two business days later, on time.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales",
+    "PLTR"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "PLTR"
+   ],
+   "signal": "Planned sale (10b5-1)",
+   "impact_score": 40,
+   "impact_reason": "planned sale",
+   "search_text": "Palantir's Shyam Sankar sold 115,320 shares for $20.2 million under an August plan. PLTR Palantir Technologies Inc. Shyam Sankar",
+   "reviewed_at": "2026-12-04T01:26:32Z",
+   "published_at": "2026-12-04T02:36:00Z",
+   "published_at_et": "Dec. 3, 2026, 9:36 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/motorola-solutions-msi-ceo-brown-option-exercise-sale",
    "title": "Motorola Solutions' CEO exercised 35,000 options at $81.37 and sold for $19.2 million.",
