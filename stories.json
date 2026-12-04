@@ -1,40 +1,82 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-04T11:29:00Z",
+ "generated_at": "2026-12-04T12:26:45Z",
  "featured": {
-  "url": "https://www.marketspill.com/p/ies-holdings-director-spouse-buys-2500-shares-ceo-cluster",
-  "title": "A director's spouse bought 2,500 IES Holdings shares. The CEO bought 247 six days earlier.",
-  "subtitle": "John Louis Fouts' insider filing (Form 4) for IES Holdings (IESC) reports a $485,475 open-market purchase at $194.19 a share on Nov. 30, filed Dec. 2.",
+  "url": "https://www.marketspill.com/p/jbs-batista-384300-share-buy-matching-form-4",
+  "title": "Wesley Batista bought 384,300 JBS shares at $12.35. Joesley Batista filed a matching buy.",
+  "subtitle": "The $4,746,105 purchase of JBS (JBS) stock sits in FIP FIAGRO, a fund owned by J&F, the company both directors own, and Joesley Batista's own Form 4 reports the same 384,300 shares and dollar figure.",
   "tags": [
    "SEC Insiders",
-   "Insider Buys",
-   "IESC"
+   "Insider Buys"
   ],
   "category": "SEC Insiders",
   "tickers": [
-   "IESC"
+   "JBS"
   ],
   "signal": "Discretionary buy",
   "impact_score": 85,
   "impact_reason": "cluster buying",
-  "search_text": "A director's spouse bought 2,500 IES Holdings shares. The CEO bought 247 six days earlier. IESC IES Holdings, Inc. Fouts John Louis",
-  "reviewed_at": "2026-12-03T11:29:48Z",
-  "published_at": "2026-12-03T13:25:51Z",
-  "published_at_et": "Dec. 3, 2026, 8:25 a.m. ET",
+  "search_text": "Wesley Batista bought 384,300 JBS shares at $12.35. Joesley Batista filed a matching buy. JBS JBS N.V. Wesley Mendonca Batista",
+  "reviewed_at": "2026-12-04T11:29:00Z",
+  "published_at": "2026-12-04T12:56:00Z",
+  "published_at_et": "Dec. 4, 2026, 7:56 a.m. ET",
   "updated_at": null
  },
  "latest_tickers": [
+  "ABNB",
   "PLTR",
   "GILD",
   "GOOGL",
   "AMZN",
   "BJ",
   "ICE",
-  "INTU",
-  "ISRG"
+  "INTU"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/jbs-batista-384300-share-buy-matching-form-4",
+   "title": "Wesley Batista bought 384,300 JBS shares at $12.35. Joesley Batista filed a matching buy.",
+   "subtitle": "The $4,746,105 purchase of JBS (JBS) stock sits in FIP FIAGRO, a fund owned by J&F, the company both directors own, and Joesley Batista's own Form 4 reports the same 384,300 shares and dollar figure.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "JBS"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 85,
+   "impact_reason": "cluster buying",
+   "search_text": "Wesley Batista bought 384,300 JBS shares at $12.35. Joesley Batista filed a matching buy. JBS JBS N.V. Wesley Mendonca Batista",
+   "reviewed_at": "2026-12-04T11:29:00Z",
+   "published_at": "2026-12-04T12:56:00Z",
+   "published_at_et": "Dec. 4, 2026, 7:56 a.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/airbnb-chesky-sold-242310-shares-planned-sale",
+   "title": "Brian Chesky sold 242,310 Airbnb shares for $44.2 million. An August plan set the terms.",
+   "subtitle": "The Airbnb (ABNB) CEO's eight lots on Dec. 1 ran from $178.485 to $185.45 a share and trimmed a 10,968,558-share Class A stake by 2.2%.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales",
+    "ABNB"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "ABNB"
+   ],
+   "signal": "Planned sale (10b5-1)",
+   "impact_score": 40,
+   "impact_reason": "planned sale",
+   "search_text": "Brian Chesky sold 242,310 Airbnb shares for $44.2 million. An August plan set the terms. ABNB Airbnb, Inc. Brian Chesky",
+   "reviewed_at": "2026-12-04T11:26:25Z",
+   "published_at": "2026-12-04T12:36:00Z",
+   "published_at_et": "Dec. 4, 2026, 7:36 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/palantir-sankar-sold-115320-shares-planned-sale",
    "title": "Palantir's Shyam Sankar sold 115,320 shares for $20.2 million under an August plan.",
