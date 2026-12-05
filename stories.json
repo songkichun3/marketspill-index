@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-05T01:28:36Z",
+ "generated_at": "2026-12-05T03:24:33Z",
  "featured": {
   "url": "https://www.marketspill.com/p/jbs-batista-384300-share-buy-matching-form-4",
   "title": "Wesley Batista bought 384,300 JBS shares at $12.35. Joesley Batista filed a matching buy.",
@@ -24,16 +24,60 @@
   "updated_at": null
  },
  "latest_tickers": [
+  "ANET",
   "CSCO",
   "CVS",
   "LLY",
   "PEP",
   "TGT",
   "UNP",
-  "ABNB",
-  "PLTR"
+  "ABNB"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/ametek-ceo-zapico-sold-60802-shares-no-plan",
+   "title": "Ametek's CEO sold 60,802 shares in one day. The form marks no trading plan.",
+   "subtitle": "David A. Zapico exercised 41,080 options and sold 60,802 Ametek (AME) shares for $14,832,771 on Dec. 3, 2026, about 14.9% of the common stake counted before the sales.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales",
+    "AME"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "AME"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 65,
+   "impact_reason": "discretionary sale of $14,832,771",
+   "search_text": "Ametek's CEO sold 60,802 shares in one day. The form marks no trading plan. AME AMETEK INC/ David A. Zapico",
+   "reviewed_at": "2026-12-05T01:28:36Z",
+   "published_at": "2026-12-05T02:56:00Z",
+   "published_at_et": "Dec. 4, 2026, 9:56 p.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/arista-ceo-ullal-planned-sale-300636-shares-trusts",
+   "title": "Arista's CEO sold 300,636 shares from family trusts. The plan dates to November 2025.",
+   "subtitle": "Five sales on Dec. 2 at a weighted average of $199.24 came to $59.9 million, about 1.2% of the 24.2 million Arista Networks (ANET) shares held before the trade.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales",
+    "ANET"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "ANET"
+   ],
+   "signal": "Planned sale (10b5-1)",
+   "impact_score": 40,
+   "impact_reason": "planned sale",
+   "search_text": "Arista's CEO sold 300,636 shares from family trusts. The plan dates to November 2025. ANET Arista Networks, Inc. Jayshree Ullal",
+   "reviewed_at": "2026-12-05T01:26:05Z",
+   "published_at": "2026-12-05T02:36:00Z",
+   "published_at_et": "Dec. 4, 2026, 9:36 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/hageman-10-spouse-trades-managed-accounts",
    "title": "Rep. Hageman reported 10 spouse trades in managed accounts, 24 days after the first.",
