@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-05T13:17:02Z",
+ "generated_at": "2026-12-05T16:23:56Z",
  "featured": {
   "url": "https://www.marketspill.com/p/jbs-batista-384300-share-buy-matching-form-4",
   "title": "Wesley Batista bought 384,300 JBS shares at $12.35. Joesley Batista filed a matching buy.",
@@ -34,6 +34,49 @@
   "ABNB"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/sellas-ceo-stergiou-sold-221217-shares-sell-to-cover",
+   "title": "SELLAS's CEO sold 221,217 shares. The footnote calls it a sell-to-cover for taxes.",
+   "subtitle": "Angelos M. Stergiou sold 221,217 shares of SELLAS Life Sciences (SLS) on Dec. 2 at $16.0156, about $3.5 million, and filed two days later.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales",
+    "SLS"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "SLS"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 55,
+   "impact_reason": "discretionary sale of $3,542,923",
+   "search_text": "SELLAS's CEO sold 221,217 shares. The footnote calls it a sell-to-cover for taxes. SLS SELLAS Life Sciences Group, Inc. Angelos M. Stergiou",
+   "reviewed_at": "2026-12-05T13:17:02Z",
+   "published_at": "2026-12-05T13:56:00Z",
+   "published_at_et": "Dec. 5, 2026, 8:56 a.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/chime-chym-ryan-king-planned-sale-357579-shares",
+   "title": "Chime's co-founder sold 357,579 shares, 71.5% of the Class A stake, under a 2025 plan.",
+   "subtitle": "Ryan A. King, co-founder and director of Chime (CHYM), sold on Dec. 2 at a $35.0275 weighted average, $12,525,098.42 in all, and the Form 4 reached the SEC on Dec. 4.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "CHYM"
+   ],
+   "signal": "Planned sale (10b5-1)",
+   "impact_score": 40,
+   "impact_reason": "planned sale",
+   "search_text": "Chime's co-founder sold 357,579 shares, 71.5% of the Class A stake, under a 2025 plan. CHYM Chime Financial, Inc. Ryan A. King",
+   "reviewed_at": "2026-12-05T13:15:27Z",
+   "published_at": "2026-12-05T13:36:00Z",
+   "published_at_et": "Dec. 5, 2026, 8:36 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/ametek-ceo-zapico-sold-60802-shares-no-plan",
    "title": "Ametek's CEO sold 60,802 shares in one day. The form marks no trading plan.",
