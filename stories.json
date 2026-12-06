@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-06T04:25:50Z",
+ "generated_at": "2026-12-06T10:24:06Z",
  "featured": {
   "url": "https://www.marketspill.com/p/jbs-batista-384300-share-buy-matching-form-4",
   "title": "Wesley Batista bought 384,300 JBS shares at $12.35. Joesley Batista filed a matching buy.",
@@ -34,6 +34,28 @@
   "ABNB"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/fair-isaac-fico-general-counsel-sold-8500-shares",
+   "title": "Fair Isaac's general counsel sold 8,500 shares, 7.3% of his stake. No plan is marked.",
+   "subtitle": "Two lots of Fair Isaac (FICO) stock sold on Dec. 2, 2026, at $700.00 and $701.65 brought $5,950,391.05; the Form 4 arrived Dec. 4, inside the two-business-day deadline.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales",
+    "FICO"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "FICO"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 55,
+   "impact_reason": "discretionary sale of $5,950,391",
+   "search_text": "Fair Isaac's general counsel sold 8,500 shares, 7.3% of his stake. No plan is marked. FICO FAIR ISAAC CORP Mark R. Scadina",
+   "reviewed_at": "2026-12-06T04:25:50Z",
+   "published_at": "2026-12-06T05:36:00Z",
+   "published_at_et": "Dec. 6, 2026, 12:36 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/sellas-ceo-stergiou-sold-221217-shares-sell-to-cover",
    "title": "SELLAS's CEO sold 221,217 shares. The footnote calls it a sell-to-cover for taxes.",
