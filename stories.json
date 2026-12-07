@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-07T12:30:11Z",
+ "generated_at": "2026-12-07T13:29:48Z",
  "featured": null,
  "latest_tickers": [
   "NVDA",
@@ -14,6 +14,48 @@
   "ANET"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/bradbury-capital-ceo-loo-fund-buys-69489-shares",
+   "title": "Bradbury Capital's CEO bought 69,489 shares in two days through a fund he controls.",
+   "subtitle": "The Dec. 2 and 3 open-market buys cost $246,838.86 and added 7.8% to the fund's stake in Bradbury Capital (BBCI).",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "BBCI"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 60,
+   "impact_reason": "open-market buy of $246,839",
+   "search_text": "Bradbury Capital's CEO bought 69,489 shares in two days through a fund he controls. BBCI Bradbury Capital Inc. See Yuen Loo",
+   "reviewed_at": "2026-12-07T12:30:11Z",
+   "published_at": "2026-12-07T13:56:00Z",
+   "published_at_et": "Dec. 7, 2026, 8:56 a.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/biohaven-director-fund-bought-199827-shares",
+   "title": "A Biohaven director's fund bought 199,827 shares. The filing came one business day later.",
+   "subtitle": "John Yetimoglu reported a $2.84 million open-market buy of Biohaven (BHVN) at a weighted average of about $14.24, lifting the fund's stake to 6,449,827 shares.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "BHVN"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 70,
+   "impact_reason": "open-market buy of $2,844,897",
+   "search_text": "A Biohaven director's fund bought 199,827 shares. The filing came one business day later. BHVN Biohaven Ltd. John Yetimoglu",
+   "reviewed_at": "2026-12-07T12:28:24Z",
+   "published_at": "2026-12-07T13:36:00Z",
+   "published_at_et": "Dec. 7, 2026, 8:36 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/wsb-vs-insiders-2026-12-06",
    "title": "NVIDIA led r/wallstreetbets with 3,661 mentions, Nov. 30 to Dec. 6. Its insiders sold $554.8 million in 90 days and bought nothing.",
