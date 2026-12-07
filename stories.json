@@ -1,19 +1,50 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-07T04:24:46Z",
+ "generated_at": "2026-12-07T10:24:19Z",
  "featured": null,
  "latest_tickers": [
-  "ANET",
-  "CSCO",
-  "CVS",
-  "LLY",
-  "PEP",
-  "TGT",
-  "UNP",
-  "ABNB"
+  "NVDA",
+  "MSTR",
+  "MU",
+  "AMD",
+  "TSLA",
+  "GOOGL",
+  "GOOG",
+  "ANET"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/wsb-vs-insiders-2026-12-06",
+   "title": "NVIDIA led r/wallstreetbets with 3,661 mentions, Nov. 30 to Dec. 6. Its insiders sold $554.8 million in 90 days and bought nothing.",
+   "subtitle": "WSB vs. Insiders: the 8 most-mentioned tickers on r/wallstreetbets, Nov. 30 to Dec. 6, each against 90 days of insider filings (Form 4).",
+   "tags": [
+    "Reddit WSB",
+    "WSB vs. Insiders",
+    "NVDA",
+    "MU",
+    "SNDK"
+   ],
+   "category": "Reddit WSB",
+   "tickers": [
+    "NVDA",
+    "MSTR",
+    "MU",
+    "SNDK",
+    "AMD",
+    "TSLA",
+    "GOOGL",
+    "GOOG"
+   ],
+   "signal": "Weekly ledger",
+   "impact_score": 68,
+   "impact_reason": "weekly WSB vs. Insiders table",
+   "search_text": "NVIDIA led r/wallstreetbets with 3,661 mentions, Nov. 30 to Dec. 6. Its insiders sold $554.8 million in 90 days and bought nothing. NVDA MSTR MU SNDK AMD TSLA GOOGL GOOG",
+   "reviewed_at": "2026-12-07T04:24:46Z",
+   "published_at": "2026-12-07T05:35:30Z",
+   "published_at_et": "Dec. 7, 2026, 12:35 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/fair-isaac-fico-general-counsel-sold-8500-shares",
    "title": "Fair Isaac's general counsel sold 8,500 shares, 7.3% of his stake. No plan is marked.",
