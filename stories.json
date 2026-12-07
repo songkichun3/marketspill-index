@@ -1,8 +1,28 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-07T14:24:33Z",
- "featured": null,
+ "generated_at": "2026-12-07T16:24:37Z",
+ "featured": {
+  "url": "https://www.marketspill.com/p/lumen-tech-chief-insider-buy-cluster",
+  "title": "Lumen's tech chief bought $99,972 of stock. A director bought nine days earlier.",
+  "subtitle": "James Fowler added 25,773 shares of Lumen Technologies (LUMN) on Dec. 4 at an average of $3.8789, a 1.6% top-up filed one business day later.",
+  "tags": [
+   "SEC Insiders",
+   "Insider Buys"
+  ],
+  "category": "SEC Insiders",
+  "tickers": [
+   "LUMN"
+  ],
+  "signal": "Discretionary buy",
+  "impact_score": 85,
+  "impact_reason": "cluster buying",
+  "search_text": "Lumen's tech chief bought $99,972 of stock. A director bought nine days earlier. LUMN Lumen Technologies, Inc. James Fowler",
+  "reviewed_at": "2026-12-07T13:27:58Z",
+  "published_at": "2026-12-07T14:55:30Z",
+  "published_at_et": "Dec. 7, 2026, 9:55 a.m. ET",
+  "updated_at": null
+ },
  "latest_tickers": [
   "NVDA",
   "MSTR",
@@ -14,6 +34,70 @@
   "ANET"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/nvidia-nvda-wallstreetbets-mentions-518",
+   "title": "Nvidia drew 518 WallStreetBets mentions in a day. The window before was all weekend.",
+   "subtitle": "The r/wallstreetbets tracker counted 518 mentions of Nvidia (NVDA) over 24 hours, up from 148, with the stock holding the No. 1 slot both times.",
+   "tags": [
+    "Reddit WSB",
+    "WSB Trending",
+    "NVDA"
+   ],
+   "category": "Reddit WSB",
+   "tickers": [
+    "NVDA"
+   ],
+   "signal": "Attention spike",
+   "impact_score": 30,
+   "impact_reason": "attention spike",
+   "search_text": "Nvidia drew 518 WallStreetBets mentions in a day. The window before was all weekend. NVDA NVIDIA",
+   "reviewed_at": "2026-12-07T13:29:48Z",
+   "published_at": "2026-12-07T16:25:38Z",
+   "published_at_et": "Dec. 7, 2026, 11:25 a.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/lumen-tech-chief-insider-buy-cluster",
+   "title": "Lumen's tech chief bought $99,972 of stock. A director bought nine days earlier.",
+   "subtitle": "James Fowler added 25,773 shares of Lumen Technologies (LUMN) on Dec. 4 at an average of $3.8789, a 1.6% top-up filed one business day later.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "LUMN"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 85,
+   "impact_reason": "cluster buying",
+   "search_text": "Lumen's tech chief bought $99,972 of stock. A director bought nine days earlier. LUMN Lumen Technologies, Inc. James Fowler",
+   "reviewed_at": "2026-12-07T13:27:58Z",
+   "published_at": "2026-12-07T14:55:30Z",
+   "published_at_et": "Dec. 7, 2026, 9:55 a.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/grab-director-tishman-bought-36000-shares",
+   "title": "A Grab director bought 36,000 shares, adding 20.8% to his stake.",
+   "subtitle": "Steven Tishman paid $2.785 a share, or $100,260, for Grab (GRAB) stock on Dec. 4, and the Form 4 arrived one business day later.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "GRAB"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 60,
+   "impact_reason": "open-market buy of $100,260",
+   "search_text": "A Grab director bought 36,000 shares, adding 20.8% to his stake. GRAB Grab Holdings Ltd Steven Tishman",
+   "reviewed_at": "2026-12-07T13:26:10Z",
+   "published_at": "2026-12-07T14:35:30Z",
+   "published_at_et": "Dec. 7, 2026, 9:35 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/bradbury-capital-ceo-loo-fund-buys-69489-shares",
    "title": "Bradbury Capital's CEO bought 69,489 shares in two days through a fund he controls.",
