@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-08T11:52:10Z",
+ "generated_at": "2026-12-08T18:11:18Z",
  "featured": {
   "url": "https://www.marketspill.com/p/lumen-tech-chief-insider-buy-cluster",
   "title": "Lumen's tech chief bought $99,972 of stock. A director bought nine days earlier.",
@@ -24,16 +24,80 @@
   "updated_at": null
  },
  "latest_tickers": [
+  "TSLA",
   "NVDA",
   "MSTR",
   "MU",
   "AMD",
-  "TSLA",
   "GOOGL",
   "GOOG",
   "ANET"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/tesla-tsla-wallstreetbets-mentions-198",
+   "title": "Tesla went from 13 to 198 WallStreetBets mentions. The earlier count was mostly weekend.",
+   "subtitle": "Tesla (TSLA) climbed from 18th to 3rd on the ApeWisdom r/wallstreetbets tracker, with 8,509 upvotes, as of 6:46 a.m. ET on Dec. 8.",
+   "tags": [
+    "Reddit WSB",
+    "WSB Trending",
+    "TSLA"
+   ],
+   "category": "Reddit WSB",
+   "tickers": [
+    "TSLA"
+   ],
+   "signal": "Attention spike",
+   "impact_score": 30,
+   "impact_reason": "attention spike",
+   "search_text": "Tesla went from 13 to 198 WallStreetBets mentions. The earlier count was mostly weekend. TSLA Tesla",
+   "reviewed_at": "2026-12-08T11:52:10Z",
+   "published_at": "2026-12-08T13:16:00Z",
+   "published_at_et": "Dec. 8, 2026, 8:16 a.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/customers-bancorp-ceo-sidhu-buys-5000-shares",
+   "title": "Customers Bancorp's CEO bought 5,000 shares on Dec. 7. He filed the same day.",
+   "subtitle": "Samvir S. Sidhu paid $359,845 for 5,000 Customers Bancorp (CUBI) shares, a 0.9% top-up on the 541,540 he held before the buy.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "CUBI"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 60,
+   "impact_reason": "open-market buy of $359,845",
+   "search_text": "Customers Bancorp's CEO bought 5,000 shares on Dec. 7. He filed the same day. CUBI Customers Bancorp, Inc. Samvir S. Sidhu",
+   "reviewed_at": "2026-12-08T11:50:03Z",
+   "published_at": "2026-12-08T12:56:00Z",
+   "published_at_et": "Dec. 8, 2026, 7:56 a.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/freedom-holding-frhc-yerdessov-sold-12500-shares",
+   "title": "Azamat Yerdessov sold 12,500 Freedom Holding shares. The filing came a business day late.",
+   "subtitle": "The Freedom Life CEO sold two lots on Dec. 2 at $170.00 and $175.00, a 5.6% trim of a 224,442-share stake in Freedom Holding (FRHC).",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "FRHC"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 55,
+   "impact_reason": "discretionary sale of $2,162,500",
+   "search_text": "Azamat Yerdessov sold 12,500 Freedom Holding shares. The filing came a business day late. FRHC Freedom Holding Corp. Azamat Yerdessov",
+   "reviewed_at": "2026-12-08T11:48:06Z",
+   "published_at": "2026-12-08T12:36:00Z",
+   "published_at_et": "Dec. 8, 2026, 7:36 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/nvidia-nvda-wallstreetbets-mentions-518",
    "title": "Nvidia drew 518 WallStreetBets mentions in a day. The window before was all weekend.",
