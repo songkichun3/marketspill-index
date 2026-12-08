@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-08T18:11:18Z",
+ "generated_at": "2026-12-08T21:55:41Z",
  "featured": {
   "url": "https://www.marketspill.com/p/lumen-tech-chief-insider-buy-cluster",
   "title": "Lumen's tech chief bought $99,972 of stock. A director bought nine days earlier.",
@@ -34,6 +34,27 @@
   "ANET"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/church-dwight-director-saligram-sold-11590-shares",
+   "title": "Church & Dwight director exercised an option for 11,590 shares and sold them the same day.",
+   "subtitle": "Ravichandra Saligram's revocable trust turned a $53.75 option into 11,590 Church & Dwight (CHD) shares and sold them at $113.25 for $1,312,567.50.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "CHD"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 55,
+   "impact_reason": "discretionary sale of $1,312,568",
+   "search_text": "Church & Dwight director exercised an option for 11,590 shares and sold them the same day. CHD CHURCH & DWIGHT CO INC /DE/ Ravichandra Krishnamurty Saligram",
+   "reviewed_at": "2026-12-08T18:11:18Z",
+   "published_at": "2026-12-08T18:36:00Z",
+   "published_at_et": "Dec. 8, 2026, 1:36 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/tesla-tsla-wallstreetbets-mentions-198",
    "title": "Tesla went from 13 to 198 WallStreetBets mentions. The earlier count was mostly weekend.",
