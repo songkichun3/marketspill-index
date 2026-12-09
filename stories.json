@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-09T12:28:26Z",
+ "generated_at": "2026-12-09T13:26:21Z",
  "featured": {
   "url": "https://www.marketspill.com/p/lumen-tech-chief-insider-buy-cluster",
   "title": "Lumen's tech chief bought $99,972 of stock. A director bought nine days earlier.",
@@ -34,6 +34,28 @@
   "ANET"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/biohaven-director-fund-buys-750000-shares",
+   "title": "A Biohaven director's fund bought 750,000 shares. The stake is now 7.5 million.",
+   "subtitle": "John Yetimoglu's insider filing reports an open-market purchase of Biohaven (BHVN) stock worth about $11 million on Dec. 8, filed the next morning.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys",
+    "BHVN"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "BHVN"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 70,
+   "impact_reason": "open-market buy of $10,967,625",
+   "search_text": "A Biohaven director's fund bought 750,000 shares. The stake is now 7.5 million. BHVN Biohaven Ltd. John Yetimoglu",
+   "reviewed_at": "2026-12-09T12:28:26Z",
+   "published_at": "2026-12-09T13:36:00Z",
+   "published_at_et": "Dec. 9, 2026, 8:36 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/american-bitcoin-abtc-justin-mateen-director-buy",
    "title": "Justin Mateen bought 420,000 American Bitcoin shares, a 36% top-up on his stake.",
