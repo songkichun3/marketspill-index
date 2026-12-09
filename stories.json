@@ -1,28 +1,8 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-09T13:26:21Z",
- "featured": {
-  "url": "https://www.marketspill.com/p/lumen-tech-chief-insider-buy-cluster",
-  "title": "Lumen's tech chief bought $99,972 of stock. A director bought nine days earlier.",
-  "subtitle": "James Fowler added 25,773 shares of Lumen Technologies (LUMN) on Dec. 4 at an average of $3.8789, a 1.6% top-up filed one business day later.",
-  "tags": [
-   "SEC Insiders",
-   "Insider Buys"
-  ],
-  "category": "SEC Insiders",
-  "tickers": [
-   "LUMN"
-  ],
-  "signal": "Discretionary buy",
-  "impact_score": 85,
-  "impact_reason": "cluster buying",
-  "search_text": "Lumen's tech chief bought $99,972 of stock. A director bought nine days earlier. LUMN Lumen Technologies, Inc. James Fowler",
-  "reviewed_at": "2026-12-07T13:27:58Z",
-  "published_at": "2026-12-07T14:55:30Z",
-  "published_at_et": "Dec. 7, 2026, 9:55 a.m. ET",
-  "updated_at": null
- },
+ "generated_at": "2026-12-09T14:24:21Z",
+ "featured": null,
  "latest_tickers": [
   "TSLA",
   "NVDA",
@@ -34,6 +14,28 @@
   "ANET"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/freedom-holding-frhc-lukyanov-12000-share-buy",
+   "title": "Sergey Lukyanov added 12,000 Freedom Holding (FRHC) shares in four lots on Dec. 7.",
+   "subtitle": "The open-market buys cost $1,645,904.50 at weighted average prices of $135.83 to $139.63 and lifted his stake 7.9%, to 164,425 shares.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys",
+    "FRHC"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "FRHC"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 70,
+   "impact_reason": "open-market buy of $1,645,904",
+   "search_text": "Sergey Lukyanov added 12,000 Freedom Holding (FRHC) shares in four lots on Dec. 7. FRHC Freedom Holding Corp. Sergey Lukyanov",
+   "reviewed_at": "2026-12-09T13:26:20Z",
+   "published_at": "2026-12-09T14:36:00Z",
+   "published_at_et": "Dec. 9, 2026, 9:36 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/biohaven-director-fund-buys-750000-shares",
    "title": "A Biohaven director's fund bought 750,000 shares. The stake is now 7.5 million.",
