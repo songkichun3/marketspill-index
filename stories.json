@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-09T11:28:47Z",
+ "generated_at": "2026-12-09T12:28:26Z",
  "featured": {
   "url": "https://www.marketspill.com/p/lumen-tech-chief-insider-buy-cluster",
   "title": "Lumen's tech chief bought $99,972 of stock. A director bought nine days earlier.",
@@ -34,6 +34,48 @@
   "ANET"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/american-bitcoin-abtc-justin-mateen-director-buy",
+   "title": "Justin Mateen bought 420,000 American Bitcoin shares, a 36% top-up on his stake.",
+   "subtitle": "Two open-market buys on Dec. 3 and 4 cost $2,119,018.50 at $4.7448 to $5.0643 a share; the insider filing for American Bitcoin (ABTC) reached the SEC on Dec. 7.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "ABTC"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 70,
+   "impact_reason": "open-market buy of $2,119,018",
+   "search_text": "Justin Mateen bought 420,000 American Bitcoin shares, a 36% top-up on his stake. ABTC American Bitcoin Corp. Justin Mateen",
+   "reviewed_at": "2026-12-09T11:28:47Z",
+   "published_at": "2026-12-09T12:56:00Z",
+   "published_at_et": "Dec. 9, 2026, 7:56 a.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/stepstone-director-brem-sold-50000-shares-same-day",
+   "title": "A StepStone director sold exactly 50,000 shares and filed the same day.",
+   "subtitle": "Monte M. Brem sold 50,000 StepStone (STEP) Class A shares on Dec. 8 for $2,267,650, four days after swapping 100,000 partnership units into stock.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "STEP"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 55,
+   "impact_reason": "discretionary sale of $2,267,650",
+   "search_text": "A StepStone director sold exactly 50,000 shares and filed the same day. STEP StepStone Group Inc. Monte M. Brem",
+   "reviewed_at": "2026-12-09T11:26:44Z",
+   "published_at": "2026-12-09T12:36:00Z",
+   "published_at_et": "Dec. 9, 2026, 7:36 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/yum-china-ceo-joey-wat-sold-57348-shares",
    "title": "Yum China's CEO sold 57,348 shares, 8.1% of the stake. The filing came a day later.",
