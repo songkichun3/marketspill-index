@@ -1,19 +1,47 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-09T19:24:31Z",
+ "generated_at": "2026-12-09T20:24:20Z",
  "featured": null,
  "latest_tickers": [
-  "TSLA",
-  "NVDA",
-  "MSTR",
+  "AMZN",
+  "AVGO",
   "MU",
-  "AMD",
-  "GOOGL",
-  "GOOG",
-  "ANET"
+  "MSFT",
+  "NVDA",
+  "TSLA",
+  "MSTR",
+  "AMD"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/rep-john-mcguire-spouse-ira-four-buys-nvidia-trim",
+   "title": "Rep. John J. McGuire's spouse bought four stocks and trimmed Nvidia. Filed 26 days later.",
+   "subtitle": "Amazon (AMZN), Broadcom (AVGO), Micron (MU) and Microsoft (MSFT) were bought and Nvidia (NVDA) partly sold on Nov. 12 and Nov. 20, each trade $1,001 to $15,000, all inside a Merrill Lynch SEP IRA.",
+   "tags": [
+    "Congress",
+    "Policy Watch",
+    "AMZN",
+    "AVGO",
+    "MU"
+   ],
+   "category": "Congress",
+   "tickers": [
+    "AMZN",
+    "AVGO",
+    "MU",
+    "MSFT",
+    "NVDA"
+   ],
+   "signal": "Mixed buys and sales",
+   "impact_score": 50,
+   "impact_reason": "congressional filing",
+   "search_text": "Rep. John J. McGuire's spouse bought four stocks and trimmed Nvidia. Filed 26 days later. AMZN AVGO MU MSFT NVDA John J. McGuire",
+   "reviewed_at": "2026-12-09T18:27:43Z",
+   "published_at": "2026-12-09T19:36:00Z",
+   "published_at_et": "Dec. 9, 2026, 2:36 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/freedom-holding-frhc-lukyanov-12000-share-buy",
    "title": "Sergey Lukyanov added 12,000 Freedom Holding (FRHC) shares in four lots on Dec. 7.",
