@@ -1,8 +1,29 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-10T11:32:14Z",
- "featured": null,
+ "generated_at": "2026-12-10T12:26:41Z",
+ "featured": {
+  "url": "https://www.marketspill.com/p/lumen-ceo-johnson-bought-52800-shares-cluster",
+  "title": "Lumen's CEO bought 52,800 shares. A second insider bought four days earlier.",
+  "subtitle": "Kathleen E. Johnson paid $201,210 for Lumen Technologies (LUMN) stock on Dec. 8, a 0.4% add to the roughly 12.3 million shares she held before the buy, and James Fowler bought $99,971.65 worth on Dec. 4.",
+  "tags": [
+   "SEC Insiders",
+   "Insider Buys",
+   "LUMN"
+  ],
+  "category": "SEC Insiders",
+  "tickers": [
+   "LUMN"
+  ],
+  "signal": "Discretionary buy",
+  "impact_score": 85,
+  "impact_reason": "cluster buying",
+  "search_text": "Lumen's CEO bought 52,800 shares. A second insider bought four days earlier. LUMN Lumen Technologies, Inc. Kathleen E. Johnson",
+  "reviewed_at": "2026-12-10T11:30:41Z",
+  "published_at": "2026-12-10T12:56:00Z",
+  "published_at_et": "Dec. 10, 2026, 7:56 a.m. ET",
+  "updated_at": null
+ },
  "latest_tickers": [
   "MMM",
   "AMZN",
@@ -14,6 +35,49 @@
   "AVGO"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/lumen-ceo-johnson-bought-52800-shares-cluster",
+   "title": "Lumen's CEO bought 52,800 shares. A second insider bought four days earlier.",
+   "subtitle": "Kathleen E. Johnson paid $201,210 for Lumen Technologies (LUMN) stock on Dec. 8, a 0.4% add to the roughly 12.3 million shares she held before the buy, and James Fowler bought $99,971.65 worth on Dec. 4.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys",
+    "LUMN"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "LUMN"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 85,
+   "impact_reason": "cluster buying",
+   "search_text": "Lumen's CEO bought 52,800 shares. A second insider bought four days earlier. LUMN Lumen Technologies, Inc. Kathleen E. Johnson",
+   "reviewed_at": "2026-12-10T11:30:41Z",
+   "published_at": "2026-12-10T12:56:00Z",
+   "published_at_et": "Dec. 10, 2026, 7:56 a.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/quest-diagnostics-ceo-davis-planned-sale-109005-shares",
+   "title": "Quest Diagnostics' CEO sold 109,005 shares for $29.5 million. A pre-set plan did it.",
+   "subtitle": "Quest Diagnostics (DGX) CEO J. E. Davis exercised options at $86.63 and $103.57 on Dec. 7 and sold all 109,005 shares the same day at weighted averages of $270.11 to $274.55; the Form 4 reached the SEC two business days later.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "DGX"
+   ],
+   "signal": "Planned sale (10b5-1)",
+   "impact_score": 40,
+   "impact_reason": "planned sale",
+   "search_text": "Quest Diagnostics' CEO sold 109,005 shares for $29.5 million. A pre-set plan did it. DGX QUEST DIAGNOSTICS INC J. E. Davis",
+   "reviewed_at": "2026-12-10T11:27:49Z",
+   "published_at": "2026-12-10T12:36:00Z",
+   "published_at_et": "Dec. 10, 2026, 7:36 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/rep-salazar-19-buys-one-sale-november-ptr",
    "title": "Rep. Salazar's report lists 19 buys and one sale in November. It arrived 33 days later.",
