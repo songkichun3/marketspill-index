@@ -1,19 +1,53 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-10T00:54:41Z",
+ "generated_at": "2026-12-10T03:24:09Z",
  "featured": null,
  "latest_tickers": [
+  "MMM",
   "AMZN",
-  "AVGO",
-  "MU",
+  "AAPL",
+  "META",
   "MSFT",
   "NVDA",
-  "TSLA",
-  "MSTR",
-  "AMD"
+  "PFE",
+  "AVGO"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/rep-salazar-19-buys-one-sale-november-ptr",
+   "title": "Rep. Salazar's report lists 19 buys and one sale in November. It arrived 33 days later.",
+   "subtitle": "Thirteen of the 20 rows are dated Nov. 5, every one is in the $1,001 to $15,000 range, and the names include Nvidia (NVDA), Apple (AAPL), Amazon (AMZN) and Meta (META).",
+   "tags": [
+    "Congress",
+    "AMZN",
+    "AAPL",
+    "MRVL"
+   ],
+   "category": "Congress",
+   "tickers": [
+    "MMM",
+    "AMZN",
+    "AAPL",
+    "BEP",
+    "GLW",
+    "GEHC",
+    "MRVL",
+    "META",
+    "MSFT",
+    "NVDA",
+    "PFE",
+    "GWW"
+   ],
+   "signal": "Mixed buys and sales",
+   "impact_score": 75,
+   "impact_reason": "20 stock transactions in one report",
+   "search_text": "Rep. Salazar's report lists 19 buys and one sale in November. It arrived 33 days later. MMM AMZN AAPL BEP GLW GEHC MRVL META MSFT NVDA PFE GWW Maria Elvira Salazar",
+   "reviewed_at": "2026-12-10T00:54:41Z",
+   "published_at": "2026-12-10T01:35:00Z",
+   "published_at_et": "Dec. 9, 2026, 8:35 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/rep-john-mcguire-spouse-ira-four-buys-nvidia-trim",
    "title": "Rep. John J. McGuire's spouse bought four stocks and trimmed Nvidia. Filed 26 days later.",
