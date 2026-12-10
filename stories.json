@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-10T12:26:41Z",
+ "generated_at": "2026-12-10T13:24:24Z",
  "featured": {
   "url": "https://www.marketspill.com/p/lumen-ceo-johnson-bought-52800-shares-cluster",
   "title": "Lumen's CEO bought 52,800 shares. A second insider bought four days earlier.",
@@ -25,16 +25,38 @@
   "updated_at": null
  },
  "latest_tickers": [
+  "AVGO",
   "MMM",
   "AMZN",
   "AAPL",
   "META",
   "MSFT",
   "NVDA",
-  "PFE",
-  "AVGO"
+  "PFE"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/broadcom-avgo-wallstreetbets-mentions-209",
+   "title": "Broadcom mentions on WallStreetBets went from 44 to 209 in a day. Attention, not a trade.",
+   "subtitle": "Broadcom (AVGO) climbed to fourth from 14th on ApeWisdom's r/wallstreetbets tracker, with 209 mentions and 449 upvotes in the 24 hours to 6:24 a.m. ET on Dec. 10.",
+   "tags": [
+    "Reddit WSB",
+    "WSB Trending",
+    "AVGO"
+   ],
+   "category": "Reddit WSB",
+   "tickers": [
+    "AVGO"
+   ],
+   "signal": "Attention spike",
+   "impact_score": 30,
+   "impact_reason": "attention spike",
+   "search_text": "Broadcom mentions on WallStreetBets went from 44 to 209 in a day. Attention, not a trade. AVGO Broadcom",
+   "reviewed_at": "2026-12-10T11:32:14Z",
+   "published_at": "2026-12-10T13:25:25Z",
+   "published_at_et": "Dec. 10, 2026, 8:25 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/lumen-ceo-johnson-bought-52800-shares-cluster",
    "title": "Lumen's CEO bought 52,800 shares. A second insider bought four days earlier.",
