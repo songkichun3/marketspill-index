@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-10T21:27:22Z",
+ "generated_at": "2026-12-10T22:24:11Z",
  "featured": {
   "url": "https://www.marketspill.com/p/lumen-ceo-johnson-bought-52800-shares-cluster",
   "title": "Lumen's CEO bought 52,800 shares. A second insider bought four days earlier.",
@@ -25,16 +25,38 @@
   "updated_at": null
  },
  "latest_tickers": [
+  "H",
   "AVGO",
   "MMM",
   "AMZN",
   "AAPL",
   "META",
   "MSFT",
-  "NVDA",
-  "PFE"
+  "NVDA"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/hyatt-h-udell-sold-5417-shares-28-pct-of-stake",
+   "title": "David Udell sold 5,417 Hyatt shares at $195.00, a 28.9% trim of his stake.",
+   "subtitle": "The two open-market sales at Hyatt Hotels (H) on Dec. 8 came to $1,056,315, were reported Dec. 10, and left 13,338 shares in his name.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales",
+    "H"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "H"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 55,
+   "impact_reason": "discretionary sale of $1,056,315",
+   "search_text": "David Udell sold 5,417 Hyatt shares at $195.00, a 28.9% trim of his stake. H Hyatt Hotels Corp David Udell",
+   "reviewed_at": "2026-12-10T21:27:22Z",
+   "published_at": "2026-12-10T22:35:30Z",
+   "published_at_et": "Dec. 10, 2026, 5:35 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/broadcom-avgo-wallstreetbets-mentions-209",
    "title": "Broadcom mentions on WallStreetBets went from 44 to 209 in a day. Attention, not a trade.",
