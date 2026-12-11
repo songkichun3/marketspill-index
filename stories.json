@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-11T13:24:19Z",
+ "generated_at": "2026-12-11T14:24:08Z",
  "featured": {
   "url": "https://www.marketspill.com/p/lumen-ceo-johnson-bought-52800-shares-cluster",
   "title": "Lumen's CEO bought 52,800 shares. A second insider bought four days earlier.",
@@ -35,6 +35,48 @@
   "AAPL"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/arcline-arxis-sale-986-million",
+   "title": "Arcline's fund sold 19.1 million Arxis shares for $986 million. 318 million Class B remain.",
+   "subtitle": "Arcline Double Eagle Master Fund-A LP, a director and 10% owner of Arxis (ARXS), sold 15,253,436 shares at $52.00 and another 3,846,153 to the company at $50.18 on Dec. 8, then filed its Form 4 on Dec. 10.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "ARXS"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 65,
+   "impact_reason": "discretionary sale of $986,178,630",
+   "search_text": "Arcline's fund sold 19.1 million Arxis shares for $986 million. 318 million Class B remain. ARXS Arxis, Inc. Arcline Double Eagle Master Fund-A LP",
+   "reviewed_at": "2026-12-11T12:30:35Z",
+   "published_at": "2026-12-11T13:56:00Z",
+   "published_at_et": "Dec. 11, 2026, 8:56 a.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/clear-secure-ceo-sold-464375-shares-zero-left",
+   "title": "A $25.2 million sale took Clear Secure's CEO to zero reported Class A shares.",
+   "subtitle": "The chief executive of Clear Secure (YOU) sold 464,375 Class A shares on Dec. 8 and 9, 2026, in six lots at weighted averages of $54.01 to $56.68, and filed the next day.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "YOU"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 65,
+   "impact_reason": "discretionary sale of $25,240,680",
+   "search_text": "A $25.2 million sale took Clear Secure's CEO to zero reported Class A shares. YOU Clear Secure, Inc. Becker Caryn Seidman",
+   "reviewed_at": "2026-12-11T12:28:32Z",
+   "published_at": "2026-12-11T13:36:00Z",
+   "published_at_et": "Dec. 11, 2026, 8:36 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/target-cornell-sold-37500-shares-from-trust",
    "title": "Brian Cornell sold 37,500 Target shares from a trust. No trading plan is marked.",
