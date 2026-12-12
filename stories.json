@@ -1,29 +1,8 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-12T10:24:04Z",
- "featured": {
-  "url": "https://www.marketspill.com/p/lumen-ceo-johnson-bought-52800-shares-cluster",
-  "title": "Lumen's CEO bought 52,800 shares. A second insider bought four days earlier.",
-  "subtitle": "Kathleen E. Johnson paid $201,210 for Lumen Technologies (LUMN) stock on Dec. 8, a 0.4% add to the roughly 12.3 million shares she held before the buy, and James Fowler bought $99,971.65 worth on Dec. 4.",
-  "tags": [
-   "SEC Insiders",
-   "Insider Buys",
-   "LUMN"
-  ],
-  "category": "SEC Insiders",
-  "tickers": [
-   "LUMN"
-  ],
-  "signal": "Discretionary buy",
-  "impact_score": 85,
-  "impact_reason": "cluster buying",
-  "search_text": "Lumen's CEO bought 52,800 shares. A second insider bought four days earlier. LUMN Lumen Technologies, Inc. Kathleen E. Johnson",
-  "reviewed_at": "2026-12-10T11:30:41Z",
-  "published_at": "2026-12-10T12:56:00Z",
-  "published_at_et": "Dec. 10, 2026, 7:56 a.m. ET",
-  "updated_at": null
- },
+ "generated_at": "2026-12-12T15:32:19Z",
+ "featured": null,
  "latest_tickers": [
   "APO",
   "T",
