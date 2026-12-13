@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-13T04:25:33Z",
+ "generated_at": "2026-12-13T09:35:52Z",
  "featured": null,
  "latest_tickers": [
   "TEAM",
@@ -14,6 +14,28 @@
   "H"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/skydance-cardinale-redbird-11-million-buy",
+   "title": "Cardinale reported an $11 million Skydance buy, a 0.4% top-up on 440 million shares.",
+   "subtitle": "A RedBird partnership tied to the Skydance (SKYD) director picked up 1,702,189 Class B shares on Dec. 9 at an average $6.4623; the Form 4 arrived Dec. 11.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys",
+    "SKYD"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "SKYD"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 70,
+   "impact_reason": "open-market buy of $11,000,056",
+   "search_text": "Cardinale reported an $11 million Skydance buy, a 0.4% top-up on 440 million shares. SKYD Skydance Corp Gerald J. Cardinale",
+   "reviewed_at": "2026-12-13T04:25:33Z",
+   "published_at": "2026-12-13T05:35:00Z",
+   "published_at_et": "Dec. 13, 2026, 12:35 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/amer-sports-haselden-sold-199982-shares-same-day-exercise",
    "title": "Stuart Haselden sold 199,982 Amer Sports (AS) shares the day he exercised the options.",
@@ -120,7 +142,7 @@
    "reviewed_at": "2026-12-12T01:26:45Z",
    "published_at": "2026-12-12T02:35:00Z",
    "published_at_et": "Dec. 11, 2026, 9:35 p.m. ET",
-   "updated_at": null
+   "updated_at": "2026-12-13T07:40:21Z"
   },
   {
    "url": "https://www.marketspill.com/p/arcline-arxis-sale-986-million",
@@ -162,7 +184,7 @@
    "reviewed_at": "2026-12-11T12:28:32Z",
    "published_at": "2026-12-11T13:36:00Z",
    "published_at_et": "Dec. 11, 2026, 8:36 a.m. ET",
-   "updated_at": null
+   "updated_at": "2026-12-13T08:52:14Z"
   },
   {
    "url": "https://www.marketspill.com/p/target-cornell-sold-37500-shares-from-trust",
@@ -1636,7 +1658,7 @@
    "reviewed_at": "2026-11-26T16:50:31Z",
    "published_at": "2026-11-26T19:35:53Z",
    "published_at_et": "Nov. 26, 2026, 2:35 p.m. ET",
-   "updated_at": null
+   "updated_at": "2026-12-13T07:40:21Z"
   },
   {
    "url": "https://www.marketspill.com/p/rep-kevin-hern-rockwell-automation-rok-three-sales",
@@ -3237,7 +3259,7 @@
    "reviewed_at": "2026-11-14T04:56:54Z",
    "published_at": "2026-11-14T05:37:00Z",
    "published_at_et": "Nov. 14, 2026, 12:37 a.m. ET",
-   "updated_at": null
+   "updated_at": "2026-12-13T07:40:20Z"
   },
   {
    "url": "https://www.marketspill.com/p/east-west-bancorp-ceo-ng-sold-35023-shares",
@@ -4150,7 +4172,7 @@
    "reviewed_at": "2026-11-06T01:09:59Z",
    "published_at": "2026-11-06T01:36:00Z",
    "published_at_et": "Nov. 5, 2026, 8:36 p.m. ET",
-   "updated_at": null
+   "updated_at": "2026-12-13T07:40:20Z"
   },
   {
    "url": "https://www.marketspill.com/p/micron-mu-wallstreetbets-mentions-250",
@@ -4675,7 +4697,7 @@
    "reviewed_at": "2026-10-30T17:52:20Z",
    "published_at": "2026-10-30T18:37:00Z",
    "published_at_et": "Oct. 30, 2026, 2:37 p.m. ET",
-   "updated_at": "2026-11-02T06:32:00Z"
+   "updated_at": "2026-12-13T07:40:19Z"
   },
   {
    "url": "https://www.marketspill.com/p/esquire-financial-kornhaber-sold-20000-shares",
