@@ -1,8 +1,29 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-14T13:28:52Z",
- "featured": null,
+ "generated_at": "2026-12-14T14:26:39Z",
+ "featured": {
+  "url": "https://www.marketspill.com/p/matador-mtdr-ceo-bought-14500-shares-president-495",
+  "title": "Matador's CEO bought 14,500 shares in two days. The president bought 495 the day before.",
+  "subtitle": "Two open-market buys on Dec. 10 and 11 came to $641,640 at Matador Resources (MTDR), a 0.3% top-up on a 5,502,000-share stake that sits mostly in family trusts.",
+  "tags": [
+   "SEC Insiders",
+   "Insider Buys",
+   "MTDR"
+  ],
+  "category": "SEC Insiders",
+  "tickers": [
+   "MTDR"
+  ],
+  "signal": "Discretionary buy",
+  "impact_score": 85,
+  "impact_reason": "cluster buying",
+  "search_text": "Matador's CEO bought 14,500 shares in two days. The president bought 495 the day before. MTDR Matador Resources Co Foran Joseph Wm",
+  "reviewed_at": "2026-12-14T13:26:31Z",
+  "published_at": "2026-12-14T14:36:00Z",
+  "published_at_et": "Dec. 14, 2026, 9:36 a.m. ET",
+  "updated_at": null
+ },
  "latest_tickers": [
   "NVDA",
   "MU",
@@ -14,6 +35,71 @@
   "MSTR"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/nvidia-nvda-wallstreetbets-mentions-274",
+   "title": "274 Nvidia mentions on WallStreetBets, up from 84. The earlier window was mostly weekend.",
+   "subtitle": "Nvidia (NVDA) drew 274 mentions on r/wallstreetbets in the 24 hours to 9:24 a.m. ET on Dec. 14, about 3.3 times the 84 counted a day earlier.",
+   "tags": [
+    "Reddit WSB",
+    "WSB Trending",
+    "NVDA"
+   ],
+   "category": "Reddit WSB",
+   "tickers": [
+    "NVDA"
+   ],
+   "signal": "Attention spike",
+   "impact_score": 30,
+   "impact_reason": "attention spike",
+   "search_text": "274 Nvidia mentions on WallStreetBets, up from 84. The earlier window was mostly weekend. NVDA NVIDIA",
+   "reviewed_at": "2026-12-14T14:26:39Z",
+   "published_at": "2026-12-14T14:27:35Z",
+   "published_at_et": "Dec. 14, 2026, 9:27 a.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/quantum-si-director-kummeth-buys-1-million-shares",
+   "title": "A Quantum-Si director bought exactly 1 million shares. His stake more than doubled.",
+   "subtitle": "Charles R. Kummeth paid $981,546 for Quantum-Si (QSI) stock on Dec. 10 and 11, at $0.97 to $0.99 a share, and reported it one business day later.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "QSI"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 60,
+   "impact_reason": "open-market buy of $981,546",
+   "search_text": "A Quantum-Si director bought exactly 1 million shares. His stake more than doubled. QSI Quantum-Si Inc Charles R. Kummeth",
+   "reviewed_at": "2026-12-14T13:28:52Z",
+   "published_at": "2026-12-14T14:56:00Z",
+   "published_at_et": "Dec. 14, 2026, 9:56 a.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/matador-mtdr-ceo-bought-14500-shares-president-495",
+   "title": "Matador's CEO bought 14,500 shares in two days. The president bought 495 the day before.",
+   "subtitle": "Two open-market buys on Dec. 10 and 11 came to $641,640 at Matador Resources (MTDR), a 0.3% top-up on a 5,502,000-share stake that sits mostly in family trusts.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys",
+    "MTDR"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "MTDR"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 85,
+   "impact_reason": "cluster buying",
+   "search_text": "Matador's CEO bought 14,500 shares in two days. The president bought 495 the day before. MTDR Matador Resources Co Foran Joseph Wm",
+   "reviewed_at": "2026-12-14T13:26:31Z",
+   "published_at": "2026-12-14T14:36:00Z",
+   "published_at_et": "Dec. 14, 2026, 9:36 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/ecarx-ceo-shen-planned-buy-class-a-shares",
    "title": "ECARX's CEO bought 1,019,300 shares under a pre-set plan. The filing took one day.",
