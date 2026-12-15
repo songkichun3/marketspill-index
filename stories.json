@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-15T01:26:32Z",
+ "generated_at": "2026-12-15T03:26:28Z",
  "featured": {
   "url": "https://www.marketspill.com/p/matador-mtdr-ceo-bought-14500-shares-president-495",
   "title": "Matador's CEO bought 14,500 shares in two days. The president bought 495 the day before.",
@@ -25,16 +25,37 @@
   "updated_at": null
  },
  "latest_tickers": [
+  "CHWY",
   "NVDA",
   "MU",
   "AVGO",
   "TSLA",
   "GOOG",
   "GOOGL",
-  "AMD",
-  "MSTR"
+  "AMD"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/chewy-argos-holdings-sold-16-7-million-shares-at-24",
+   "title": "Argos Holdings sold 16.7 million Chewy shares at $24. Another 8.3 million went to Chewy.",
+   "subtitle": "The Chewy (CHWY) 10% owner's Form 4 shows a $400,000,008 sale on Dec. 10 and a $199,999,992 disposition to the company on Dec. 14, both at $24.00 a share.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "CHWY"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 65,
+   "impact_reason": "discretionary sale of $400,000,008",
+   "search_text": "Argos Holdings sold 16.7 million Chewy shares at $24. Another 8.3 million went to Chewy. CHWY Chewy, Inc. Argos Holdings GP LLC",
+   "reviewed_at": "2026-12-15T01:26:32Z",
+   "published_at": "2026-12-15T02:35:18Z",
+   "published_at_et": "Dec. 14, 2026, 9:35 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/dr-horton-auld-sold-20000-shares-gifted-10000",
    "title": "David Auld sold exactly 20,000 D.R. Horton shares and gifted 10,000 more the same day.",
