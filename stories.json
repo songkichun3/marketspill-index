@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-15T11:30:08Z",
+ "generated_at": "2026-12-15T12:26:53Z",
  "featured": {
   "url": "https://www.marketspill.com/p/matador-mtdr-ceo-bought-14500-shares-president-495",
   "title": "Matador's CEO bought 14,500 shares in two days. The president bought 495 the day before.",
@@ -35,6 +35,49 @@
   "GOOGL"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/skydance-director-cardinale-4-2-million-buy",
+   "title": "A $4.2 million buy added 0.1% to Gerald Cardinale's Skydance stake.",
+   "subtitle": "The Skydance (SKYD) director picked up 597,887 Class B shares on Dec. 10 at a volume-weighted average of $6.9605, through a RedBird partnership.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys",
+    "SKYD"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "SKYD"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 70,
+   "impact_reason": "open-market buy of $4,161,592",
+   "search_text": "A $4.2 million buy added 0.1% to Gerald Cardinale's Skydance stake. SKYD Skydance Corp Gerald J. Cardinale",
+   "reviewed_at": "2026-12-15T11:27:58Z",
+   "published_at": "2026-12-15T12:55:50Z",
+   "published_at_et": "Dec. 15, 2026, 7:55 a.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/symbotic-director-pagliuca-bought-100000-shares",
+   "title": "A Symbotic director bought exactly 100,000 shares, about $3.2 million.",
+   "subtitle": "Stephen G. Pagliuca's insider filing shows two open-market buys of Symbotic (SYM) on Dec. 11 totaling $3,196,452 at weighted average prices of $31.76 and $32.41.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "SYM"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 70,
+   "impact_reason": "open-market buy of $3,196,452",
+   "search_text": "A Symbotic director bought exactly 100,000 shares, about $3.2 million. SYM Symbotic Inc. Stephen G. Pagliuca",
+   "reviewed_at": "2026-12-15T11:26:00Z",
+   "published_at": "2026-12-15T12:35:50Z",
+   "published_at_et": "Dec. 15, 2026, 7:35 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/atlassian-ceo-cannon-brookes-10b5-1-buy-13400-shares",
    "title": "Atlassian's CEO bought 13,400 shares on Dec. 11. The plan dates to August.",
