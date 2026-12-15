@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-15T21:26:38Z",
+ "generated_at": "2026-12-15T22:24:28Z",
  "featured": {
   "url": "https://www.marketspill.com/p/matador-mtdr-ceo-bought-14500-shares-president-495",
   "title": "Matador's CEO bought 14,500 shares in two days. The president bought 495 the day before.",
@@ -25,16 +25,38 @@
   "updated_at": null
  },
  "latest_tickers": [
+  "HOOD",
   "C",
   "DDOG",
   "ELF",
   "NVDA",
   "PANW",
   "ORCL",
-  "TEAM",
-  "CHWY"
+  "TEAM"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/robinhood-director-malka-fund-bought-222000-shares",
+   "title": "Robinhood director Meyer Malka's fund bought 222,000 shares for $14.9 million.",
+   "subtitle": "Bullfrog Capital paid $67.02 to $67.515 a share for Robinhood (HOOD) stock on Dec. 11, a 2.7% top-up on the 8,246,284 shares Malka already reported.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys",
+    "HOOD"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "HOOD"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 70,
+   "impact_reason": "open-market buy of $14,941,777",
+   "search_text": "Robinhood director Meyer Malka's fund bought 222,000 shares for $14.9 million. HOOD Robinhood Markets, Inc. Meyer Malka",
+   "reviewed_at": "2026-12-15T21:26:38Z",
+   "published_at": "2026-12-15T22:36:00Z",
+   "published_at_et": "Dec. 15, 2026, 5:36 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/rep-jonathan-jackson-eight-november-trades-nvidia-palo-alto",
    "title": "Rep. Jonathan Jackson reported eight November trades. The oldest was 42 days old.",
