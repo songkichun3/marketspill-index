@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-15T20:11:02Z",
+ "generated_at": "2026-12-15T21:26:38Z",
  "featured": {
   "url": "https://www.marketspill.com/p/matador-mtdr-ceo-bought-14500-shares-president-495",
   "title": "Matador's CEO bought 14,500 shares in two days. The president bought 495 the day before.",
@@ -25,16 +25,45 @@
   "updated_at": null
  },
  "latest_tickers": [
+  "C",
+  "DDOG",
+  "ELF",
+  "NVDA",
+  "PANW",
   "ORCL",
   "TEAM",
-  "CHWY",
-  "NVDA",
-  "MU",
-  "AVGO",
-  "TSLA",
-  "GOOG"
+  "CHWY"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/rep-jonathan-jackson-eight-november-trades-nvidia-palo-alto",
+   "title": "Rep. Jonathan Jackson reported eight November trades. The oldest was 42 days old.",
+   "subtitle": "Five sales and three buys, including two Palo Alto Networks (PANW) purchases and a partial Nvidia (NVDA) sale.",
+   "tags": [
+    "Congress",
+    "C",
+    "DDOG",
+    "NVDA"
+   ],
+   "category": "Congress",
+   "tickers": [
+    "C",
+    "DDOG",
+    "ELF",
+    "GH",
+    "NVDA",
+    "PANW",
+    "WMB"
+   ],
+   "signal": "Mixed buys and sales",
+   "impact_score": 50,
+   "impact_reason": "congressional filing",
+   "search_text": "Rep. Jonathan Jackson reported eight November trades. The oldest was 42 days old. C DDOG ELF GH NVDA PANW WMB Jonathan Jackson",
+   "reviewed_at": "2026-12-15T20:11:01Z",
+   "published_at": "2026-12-15T20:35:30Z",
+   "published_at_et": "Dec. 15, 2026, 3:35 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/oracle-orcl-wallstreetbets-mentions-363",
    "title": "Oracle mentions on WallStreetBets went from 18 to 363 in one day.",
