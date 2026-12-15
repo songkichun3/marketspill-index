@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-15T03:26:28Z",
+ "generated_at": "2026-12-15T06:24:00Z",
  "featured": {
   "url": "https://www.marketspill.com/p/matador-mtdr-ceo-bought-14500-shares-president-495",
   "title": "Matador's CEO bought 14,500 shares in two days. The president bought 495 the day before.",
@@ -25,16 +25,38 @@
   "updated_at": null
  },
  "latest_tickers": [
+  "TEAM",
   "CHWY",
   "NVDA",
   "MU",
   "AVGO",
   "TSLA",
   "GOOG",
-  "GOOGL",
-  "AMD"
+  "GOOGL"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/atlassian-ceo-cannon-brookes-10b5-1-buy-13400-shares",
+   "title": "Atlassian's CEO bought 13,400 shares on Dec. 11. The plan dates to August.",
+   "subtitle": "Michael Cannon-Brookes spent about $1.7 million on Atlassian (TEAM) stock in six lots, a 2.4% top-up on a 557,340-share trust stake.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys",
+    "TEAM"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "TEAM"
+   ],
+   "signal": "Planned buy (10b5-1)",
+   "impact_score": 55,
+   "impact_reason": "open-market buy under a 10b5-1 plan of $1,688,594",
+   "search_text": "Atlassian's CEO bought 13,400 shares on Dec. 11. The plan dates to August. TEAM Atlassian Corp Michael Cannon-Brookes",
+   "reviewed_at": "2026-12-15T03:26:28Z",
+   "published_at": "2026-12-15T04:35:30Z",
+   "published_at_et": "Dec. 14, 2026, 11:35 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/chewy-argos-holdings-sold-16-7-million-shares-at-24",
    "title": "Argos Holdings sold 16.7 million Chewy shares at $24. Another 8.3 million went to Chewy.",
