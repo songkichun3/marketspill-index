@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-15T12:26:53Z",
+ "generated_at": "2026-12-15T13:24:22Z",
  "featured": {
   "url": "https://www.marketspill.com/p/matador-mtdr-ceo-bought-14500-shares-president-495",
   "title": "Matador's CEO bought 14,500 shares in two days. The president bought 495 the day before.",
@@ -25,16 +25,38 @@
   "updated_at": null
  },
  "latest_tickers": [
+  "ORCL",
   "TEAM",
   "CHWY",
   "NVDA",
   "MU",
   "AVGO",
   "TSLA",
-  "GOOG",
-  "GOOGL"
+  "GOOG"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/oracle-orcl-wallstreetbets-mentions-363",
+   "title": "Oracle mentions on WallStreetBets went from 18 to 363 in one day.",
+   "subtitle": "Oracle (ORCL) moved to No. 2 on the r/wallstreetbets tracker, up from No. 6, and the day it is being compared with was mostly a weekend.",
+   "tags": [
+    "Reddit WSB",
+    "WSB Trending",
+    "ORCL"
+   ],
+   "category": "Reddit WSB",
+   "tickers": [
+    "ORCL"
+   ],
+   "signal": "Attention spike",
+   "impact_score": 30,
+   "impact_reason": "attention spike",
+   "search_text": "Oracle mentions on WallStreetBets went from 18 to 363 in one day. ORCL Oracle",
+   "reviewed_at": "2026-12-15T11:30:08Z",
+   "published_at": "2026-12-15T13:25:23Z",
+   "published_at_et": "Dec. 15, 2026, 8:25 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/skydance-director-cardinale-4-2-million-buy",
    "title": "A $4.2 million buy added 0.1% to Gerald Cardinale's Skydance stake.",
