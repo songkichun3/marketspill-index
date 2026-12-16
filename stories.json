@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-16T02:13:26Z",
+ "generated_at": "2026-12-16T03:25:29Z",
  "featured": {
   "url": "https://www.marketspill.com/p/matador-mtdr-ceo-bought-14500-shares-president-495",
   "title": "Matador's CEO bought 14,500 shares in two days. The president bought 495 the day before.",
@@ -35,6 +35,48 @@
   "TEAM"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/vivmark-director-neithercut-sold-100000-shares-options",
+   "title": "Vivmark director sold 100,000 shares in two days, all from options exercised that day.",
+   "subtitle": "David J. Neithercut, a Vivmark Residential (VMRK) director, exercised 50,000 options at $60.76 on Dec. 11 and again on Dec. 14, then sold each batch for a combined $6,667,000.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "VMRK"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 55,
+   "impact_reason": "discretionary sale of $6,667,000",
+   "search_text": "Vivmark director sold 100,000 shares in two days, all from options exercised that day. VMRK VIVMARK RESIDENTIAL David J. Neithercut",
+   "reviewed_at": "2026-12-16T01:27:39Z",
+   "published_at": "2026-12-16T03:26:30Z",
+   "published_at_et": "Dec. 15, 2026, 10:26 p.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/lemonade-president-wininger-28000-share-buy",
+   "title": "Lemonade's president bought 28,000 shares. The filing landed a business day later.",
+   "subtitle": "Shai Wininger paid $36.08 a share, $1,010,240 in all, on Dec. 14, a 0.6% top-up on a 4.42 million-share stake in Lemonade (LMND).",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "LMND"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 70,
+   "impact_reason": "open-market buy of $1,010,240",
+   "search_text": "Lemonade's president bought 28,000 shares. The filing landed a business day later. LMND Lemonade, Inc. Shai Wininger",
+   "reviewed_at": "2026-12-16T01:25:41Z",
+   "published_at": "2026-12-16T02:35:30Z",
+   "published_at_et": "Dec. 15, 2026, 9:35 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/robinhood-director-malka-fund-bought-222000-shares",
    "title": "Robinhood director Meyer Malka's fund bought 222,000 shares for $14.9 million.",
