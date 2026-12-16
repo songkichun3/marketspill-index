@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-16T03:25:29Z",
+ "generated_at": "2026-12-16T04:43:47Z",
  "featured": {
   "url": "https://www.marketspill.com/p/matador-mtdr-ceo-bought-14500-shares-president-495",
   "title": "Matador's CEO bought 14,500 shares in two days. The president bought 495 the day before.",
@@ -25,16 +25,37 @@
   "updated_at": null
  },
  "latest_tickers": [
+  "U",
   "HOOD",
   "C",
   "DDOG",
   "ELF",
   "NVDA",
   "PANW",
-  "ORCL",
-  "TEAM"
+  "ORCL"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/unity-cfo-yahes-sold-47000-shares",
+   "title": "Unity's CFO sold 47,000 shares, a 7.4% trim. The Form 4 arrived the next day.",
+   "subtitle": "Jarrod Yahes of Unity Software (U) sold exactly 47,000 shares on Dec. 14, 2026, at a weighted average of $53.82, about $2.5 million, and still holds 586,981.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "U"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 55,
+   "impact_reason": "discretionary sale of $2,529,540",
+   "search_text": "Unity's CFO sold 47,000 shares, a 7.4% trim. The Form 4 arrived the next day. U Unity Software Inc. Jarrod Yahes",
+   "reviewed_at": "2026-12-16T03:25:29Z",
+   "published_at": "2026-12-16T04:36:00Z",
+   "published_at_et": "Dec. 15, 2026, 11:36 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/vivmark-director-neithercut-sold-100000-shares-options",
    "title": "Vivmark director sold 100,000 shares in two days, all from options exercised that day.",
