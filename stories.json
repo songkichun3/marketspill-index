@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-17T11:28:09Z",
+ "generated_at": "2026-12-17T12:27:47Z",
  "featured": {
   "url": "https://www.marketspill.com/p/rep-gilbert-cisneros-80-trades-one-house-report",
   "title": "Rep. Gilbert Cisneros reported 80 trades in one filing, 39 of them on Nov. 20.",
@@ -97,16 +97,59 @@
   "updated_at": null
  },
  "latest_tickers": [
+  "ABNB",
   "ADBE",
   "AMD",
   "APP",
   "ANET",
   "CSCO",
   "COIN",
-  "CMCSA",
-  "COST"
+  "CMCSA"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/tenet-director-bierman-sold-5000-shares",
+   "title": "A Tenet director sold 5,000 shares, 15.8% of his stake. The filing arrived a day later.",
+   "subtitle": "James L. Bierman sold the Tenet Healthcare (THC) shares at $286.50 on Dec. 15 for $1,432,500 and still holds 26,604.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "THC"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 55,
+   "impact_reason": "discretionary sale of $1,432,500",
+   "search_text": "A Tenet director sold 5,000 shares, 15.8% of his stake. The filing arrived a day later. THC TENET HEALTHCARE CORP James L. Bierman",
+   "reviewed_at": "2026-12-17T11:28:09Z",
+   "published_at": "2026-12-17T12:56:00Z",
+   "published_at_et": "Dec. 17, 2026, 7:56 a.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/airbnb-chesky-planned-sale-242310-shares",
+   "title": "Airbnb CEO Brian Chesky sold 242,310 shares for $45.4 million under an August plan.",
+   "subtitle": "Six lots on Dec. 14 and 15, filled between $185.93 and $189.84, trimmed 2.2% of a 10.9 million-share Airbnb (ABNB) Class A stake.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales",
+    "ABNB"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "ABNB"
+   ],
+   "signal": "Planned sale (10b5-1)",
+   "impact_score": 40,
+   "impact_reason": "planned sale",
+   "search_text": "Airbnb CEO Brian Chesky sold 242,310 shares for $45.4 million under an August plan. ABNB Airbnb, Inc. Brian Chesky",
+   "reviewed_at": "2026-12-17T11:27:05Z",
+   "published_at": "2026-12-17T12:36:00Z",
+   "published_at_et": "Dec. 17, 2026, 7:36 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/rep-gilbert-cisneros-80-trades-one-house-report",
    "title": "Rep. Gilbert Cisneros reported 80 trades in one filing, 39 of them on Nov. 20.",
