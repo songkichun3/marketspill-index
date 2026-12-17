@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-17T22:26:20Z",
+ "generated_at": "2026-12-17T23:26:58Z",
  "featured": {
   "url": "https://www.marketspill.com/p/rep-gilbert-cisneros-80-trades-one-house-report",
   "title": "Rep. Gilbert Cisneros reported 80 trades in one filing, 39 of them on Nov. 20.",
@@ -97,16 +97,38 @@
   "updated_at": null
  },
  "latest_tickers": [
+  "MU",
   "ABNB",
   "ADBE",
   "AMD",
   "APP",
   "ANET",
   "CSCO",
-  "COIN",
-  "CMCSA"
+  "COIN"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/micron-mu-wallstreetbets-mentions-801",
+   "title": "Micron (MU) mentions tripled to 801 on WallStreetBets in a day.",
+   "subtitle": "ApeWisdom's r/wallstreetbets tracker counted 801 mentions of Micron Technology (MU) in the 24 hours to 5:24 p.m. ET on Dec. 17, up from 261 a day earlier.",
+   "tags": [
+    "Reddit WSB",
+    "WSB Trending",
+    "MU"
+   ],
+   "category": "Reddit WSB",
+   "tickers": [
+    "MU"
+   ],
+   "signal": "Attention spike",
+   "impact_score": 30,
+   "impact_reason": "attention spike",
+   "search_text": "Micron (MU) mentions tripled to 801 on WallStreetBets in a day. MU Micron Technology",
+   "reviewed_at": "2026-12-17T22:26:20Z",
+   "published_at": "2026-12-17T23:35:30Z",
+   "published_at_et": "Dec. 17, 2026, 6:35 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/tenet-director-bierman-sold-5000-shares",
    "title": "A Tenet director sold 5,000 shares, 15.8% of his stake. The filing arrived a day later.",
