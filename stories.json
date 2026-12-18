@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-18T12:28:39Z",
+ "generated_at": "2026-12-18T13:24:17Z",
  "featured": {
   "url": "https://www.marketspill.com/p/rep-gilbert-cisneros-80-trades-one-house-report",
   "title": "Rep. Gilbert Cisneros reported 80 trades in one filing, 39 of them on Nov. 20.",
@@ -107,6 +107,27 @@
   "COIN"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/lycia-lyca-director-burroughs-buys-11325-shares",
+   "title": "Amy L. Burroughs bought 11,325 Lycia Therapeutics shares. Her trust held none before.",
+   "subtitle": "The Lycia Therapeutics (LYCA) director paid $44.50 a share, $503,962.50 in all, in a single open-market buy on Dec. 15, 2026.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "LYCA"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 60,
+   "impact_reason": "open-market buy of $503,962",
+   "search_text": "Amy L. Burroughs bought 11,325 Lycia Therapeutics shares. Her trust held none before. LYCA Lycia Therapeutics, Inc. Amy L. Burroughs",
+   "reviewed_at": "2026-12-18T12:28:39Z",
+   "published_at": "2026-12-18T13:36:00Z",
+   "published_at_et": "Dec. 18, 2026, 8:36 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/tfs-financial-director-weir-buys-16500-shares-ira",
    "title": "A TFS Financial director bought 16,500 shares in his IRA, a 17.3% top-up on his stake.",
