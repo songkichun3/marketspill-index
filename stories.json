@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-18T03:27:07Z",
+ "generated_at": "2026-12-18T06:23:23Z",
  "featured": {
   "url": "https://www.marketspill.com/p/rep-gilbert-cisneros-80-trades-one-house-report",
   "title": "Rep. Gilbert Cisneros reported 80 trades in one filing, 39 of them on Nov. 20.",
@@ -107,6 +107,28 @@
   "COIN"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/bloom-energy-be-kurzymski-sold-8036-shares-tax-footnote",
+   "title": "Bloom Energy's accounting chief sold 8,036 shares. The footnote says it was for taxes.",
+   "subtitle": "Maciej Kurzymski, chief accounting officer of Bloom Energy (BE), sold about $1.5 million of stock on Dec. 16, 2026, a 10.4% trim, and the insider filing (Form 4) landed the next night.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales",
+    "BE"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "BE"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 55,
+   "impact_reason": "discretionary sale of $1,511,250",
+   "search_text": "Bloom Energy's accounting chief sold 8,036 shares. The footnote says it was for taxes. BE Bloom Energy Corp Maciej Kurzymski",
+   "reviewed_at": "2026-12-18T03:27:07Z",
+   "published_at": "2026-12-18T04:35:26Z",
+   "published_at_et": "Dec. 17, 2026, 11:35 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/mbx-biosciences-ceo-hoerter-sold-15000-shares-trust",
    "title": "MBX Biosciences' CEO sold 15,000 shares from his trust. The filing arrived the same day.",
