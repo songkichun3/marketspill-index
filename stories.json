@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-18T17:27:23Z",
+ "generated_at": "2026-12-18T18:24:49Z",
  "featured": {
   "url": "https://www.marketspill.com/p/rep-gilbert-cisneros-80-trades-one-house-report",
   "title": "Rep. Gilbert Cisneros reported 80 trades in one filing, 39 of them on Nov. 20.",
@@ -107,6 +107,35 @@
   "COIN"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/rep-thomas-kean-seven-november-trades-one-report",
+   "title": "Rep. Thomas Kean reported seven November trades at once. The oldest was 44 days old.",
+   "subtitle": "Three buys and four sales, each $1,001 to $15,000, in Akamai (AKAM), ESAB (ESAB), Fidelity National Information Services (FIS), MasTec (MTZ), nVent (NVT), Stryker (SYK) and Talen Energy (TLN), filed Dec. 17.",
+   "tags": [
+    "Congress",
+    "ESAB",
+    "FIS",
+    "SYK"
+   ],
+   "category": "Congress",
+   "tickers": [
+    "AKAM",
+    "ESAB",
+    "FIS",
+    "MTZ",
+    "NVT",
+    "SYK",
+    "TLN"
+   ],
+   "signal": "Mixed buys and sales",
+   "impact_score": 50,
+   "impact_reason": "congressional filing",
+   "search_text": "Rep. Thomas Kean reported seven November trades at once. The oldest was 44 days old. AKAM ESAB FIS MTZ NVT SYK TLN Thomas H. Kean",
+   "reviewed_at": "2026-12-18T17:27:23Z",
+   "published_at": "2026-12-18T18:36:05Z",
+   "published_at_et": "Dec. 18, 2026, 1:36 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/lycia-lyca-director-burroughs-buys-11325-shares",
    "title": "Amy L. Burroughs bought 11,325 Lycia Therapeutics shares. Her trust held none before.",
