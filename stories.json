@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-18T01:28:07Z",
+ "generated_at": "2026-12-18T03:27:07Z",
  "featured": {
   "url": "https://www.marketspill.com/p/rep-gilbert-cisneros-80-trades-one-house-report",
   "title": "Rep. Gilbert Cisneros reported 80 trades in one filing, 39 of them on Nov. 20.",
@@ -107,6 +107,48 @@
   "COIN"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/mbx-biosciences-ceo-hoerter-sold-15000-shares-trust",
+   "title": "MBX Biosciences' CEO sold 15,000 shares from his trust. The filing arrived the same day.",
+   "subtitle": "Steven L. Hoerter's Dec. 16 sale of MBX Biosciences (MBX) stock totaled $1,241,400 at $82.76 a share, a 15.3% trim of the 98,045 shares he held before the trade.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "MBX"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 55,
+   "impact_reason": "discretionary sale of $1,241,400",
+   "search_text": "MBX Biosciences' CEO sold 15,000 shares from his trust. The filing arrived the same day. MBX MBX Biosciences, Inc. Steven L. Hoerter",
+   "reviewed_at": "2026-12-18T01:28:07Z",
+   "published_at": "2026-12-18T02:55:50Z",
+   "published_at_et": "Dec. 17, 2026, 9:55 p.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/celanese-cfo-kyrish-buys-3000-shares",
+   "title": "Celanese's CFO bought 3,000 shares, a 10.3% top-up on his stake. Filed a day later.",
+   "subtitle": "Chuck Kyrish paid $124,515 for Celanese (CE) stock on Dec. 15, lifting his direct holding to 32,114 shares.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "CE"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 60,
+   "impact_reason": "open-market buy of $124,515",
+   "search_text": "Celanese's CFO bought 3,000 shares, a 10.3% top-up on his stake. Filed a day later. CE Celanese Corp Chuck Kyrish",
+   "reviewed_at": "2026-12-18T01:26:03Z",
+   "published_at": "2026-12-18T02:35:45Z",
+   "published_at_et": "Dec. 17, 2026, 9:35 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/guardant-health-cfo-sold-26000-shares-47-percent-of-stake",
    "title": "Guardant Health's CFO sold exactly 26,000 shares, 47% of the stake, on Dec. 16.",
