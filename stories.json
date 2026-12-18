@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-18T11:28:15Z",
+ "generated_at": "2026-12-18T12:28:39Z",
  "featured": {
   "url": "https://www.marketspill.com/p/rep-gilbert-cisneros-80-trades-one-house-report",
   "title": "Rep. Gilbert Cisneros reported 80 trades in one filing, 39 of them on Nov. 20.",
@@ -107,6 +107,48 @@
   "COIN"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/tfs-financial-director-weir-buys-16500-shares-ira",
+   "title": "A TFS Financial director bought 16,500 shares in his IRA, a 17.3% top-up on his stake.",
+   "subtitle": "Daniel F. Weir paid $14.01 a share for TFS Financial (TFSL) stock, $231,165 in all, on Dec. 15 and filed the report two business days later.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "TFSL"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 60,
+   "impact_reason": "open-market buy of $231,165",
+   "search_text": "A TFS Financial director bought 16,500 shares in his IRA, a 17.3% top-up on his stake. TFSL TFS Financial CORP Daniel F. Weir",
+   "reviewed_at": "2026-12-18T11:28:15Z",
+   "published_at": "2026-12-18T12:56:05Z",
+   "published_at_et": "Dec. 18, 2026, 7:56 a.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/vertical-data-ceo-soni-private-placement-buy-late-form-4",
+   "title": "Vertical Data's CEO bought $251,001 in a private placement. The Form 4 took 45 days.",
+   "subtitle": "Deven Soni's AASD Investments LLC paid $3.00 a share for 83,667 shares of Vertical Data (VDTA) on Nov. 2; the report reached the SEC 31 business days later, past a two-business-day deadline.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "VDTA"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 60,
+   "impact_reason": "open-market buy of $251,001",
+   "search_text": "Vertical Data's CEO bought $251,001 in a private placement. The Form 4 took 45 days. VDTA Vertical Data Inc. Deven Soni",
+   "reviewed_at": "2026-12-18T11:26:56Z",
+   "published_at": "2026-12-18T12:36:00Z",
+   "published_at_et": "Dec. 18, 2026, 7:36 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/bloom-energy-be-kurzymski-sold-8036-shares-tax-footnote",
    "title": "Bloom Energy's accounting chief sold 8,036 shares. The footnote says it was for taxes.",
