@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-18T23:30:12Z",
+ "generated_at": "2026-12-19T00:31:05Z",
  "featured": {
   "url": "https://www.marketspill.com/p/rep-gilbert-cisneros-80-trades-one-house-report",
   "title": "Rep. Gilbert Cisneros reported 80 trades in one filing, 39 of them on Nov. 20.",
@@ -107,6 +107,49 @@
   "COIN"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/samsara-andreessen-trust-sold-600000-shares",
+   "title": "A trust with Marc Andreessen as trustee sold exactly 600,000 Samsara shares in two days.",
+   "subtitle": "The five lots at Samsara (IOT) brought in about $24.7 million, 26.5% of the stake held before the sale, and the Form 4 landed one business day later.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales",
+    "IOT"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "IOT"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 65,
+   "impact_reason": "discretionary sale of $24,691,460",
+   "search_text": "A trust with Marc Andreessen as trustee sold exactly 600,000 Samsara shares in two days. IOT Samsara Inc. Marc L. Andreessen",
+   "reviewed_at": "2026-12-18T23:30:12Z",
+   "published_at": "2026-12-19T00:56:00Z",
+   "published_at_et": "Dec. 18, 2026, 7:56 p.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/tempus-ai-lefkofsky-200000-share-planned-sale",
+   "title": "Tempus AI's CEO sold exactly 200,000 shares, 0.6% of his stake, under a March plan.",
+   "subtitle": "Eric P. Lefkofsky's insider filing shows 15 lots of Tempus AI (TEM) sold on Dec. 17 at weighted average prices of $62.77 to $66.30, worth about $12.9 million, with roughly 35.7 million shares still held across eight lines.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "TEM"
+   ],
+   "signal": "Planned sale (10b5-1)",
+   "impact_score": 40,
+   "impact_reason": "planned sale",
+   "search_text": "Tempus AI's CEO sold exactly 200,000 shares, 0.6% of his stake, under a March plan. TEM Tempus AI, Inc. Eric P. Lefkofsky",
+   "reviewed_at": "2026-12-18T23:27:36Z",
+   "published_at": "2026-12-19T00:36:00Z",
+   "published_at_et": "Dec. 18, 2026, 7:36 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/fair-isaac-fico-bowers-sold-3700-shares",
    "title": "Fair Isaac EVP Thomas Bowers sold 3,700 shares, 28% of his stake, for $2.4 million.",
