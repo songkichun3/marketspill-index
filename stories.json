@@ -1,19 +1,40 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-19T04:24:03Z",
+ "generated_at": "2026-12-19T06:00:25Z",
  "featured": null,
  "latest_tickers": [
+  "DAL",
   "OKTA",
   "MU",
   "ABNB",
   "ADBE",
   "AMD",
   "APP",
-  "ANET",
-  "CSCO"
+  "ANET"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/berkshire-delta-dal-308-million-buy-three-days",
+   "title": "Berkshire bought $308 million of Delta stock in three days and filed the same night.",
+   "subtitle": "Six open-market buys of Delta Air Lines (DAL) stock, Dec. 16 to 18, totaled 3,815,762 shares and pushed the stake to 69,607,000.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "DAL"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 70,
+   "impact_reason": "open-market buy of $308,416,553",
+   "search_text": "Berkshire bought $308 million of Delta stock in three days and filed the same night. DAL DELTA AIR LINES, INC. BERKSHIRE HATHAWAY INC",
+   "reviewed_at": "2026-12-19T03:27:50Z",
+   "published_at": "2026-12-19T04:36:00Z",
+   "published_at_et": "Dec. 18, 2026, 11:36 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/okta-cfo-tighe-planned-sale-57000-shares",
    "title": "Okta's CFO sold exactly 57,000 shares for $11.8 million. A July plan set the terms.",
