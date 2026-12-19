@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-19T16:27:19Z",
+ "generated_at": "2026-12-19T19:45:32Z",
  "featured": null,
  "latest_tickers": [
   "DAL",
@@ -14,6 +14,48 @@
   "ANET"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/viavi-cfo-daskal-sold-115361-shares-half-stake",
+   "title": "Viavi's CFO sold 115,361 shares in one day. That is 48.7% of what he held.",
+   "subtitle": "The finance chief at Viavi Solutions (VIAV) sold $4.1 million of stock on Dec. 17 and filed the report the next morning.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "VIAV"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 55,
+   "impact_reason": "discretionary sale of $4,127,617",
+   "search_text": "Viavi's CFO sold 115,361 shares in one day. That is 48.7% of what he held. VIAV VIAVI SOLUTIONS INC. Ilan Daskal",
+   "reviewed_at": "2026-12-19T16:27:18Z",
+   "published_at": "2026-12-19T17:55:10Z",
+   "published_at_et": "Dec. 19, 2026, 12:55 p.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/sysco-syy-ki-atlantic-sold-entire-stake-to-affiliate",
+   "title": "Ki Atlantic sold all 66.7 million of its Sysco shares. The buyer was its own affiliate.",
+   "subtitle": "A 10% owner of Sysco (SYY) sold 66,725,133 shares at $75.67 each, about $5.05 billion, to Cherry Hill Investments S.a r.l., which the footnote calls an affiliate of the seller.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "SYY"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 65,
+   "impact_reason": "discretionary sale of $5,049,090,814",
+   "search_text": "Ki Atlantic sold all 66.7 million of its Sysco shares. The buyer was its own affiliate. SYY Sysco Holdings Corp Ki Atlantic Holdings Limited",
+   "reviewed_at": "2026-12-19T16:25:58Z",
+   "published_at": "2026-12-19T17:35:00Z",
+   "published_at_et": "Dec. 19, 2026, 12:35 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/westinghouse-air-brake-deninno-6000-shares-exchange-fund",
    "title": "Westinghouse Air Brake's general counsel put 6,000 shares into an exchange fund.",
