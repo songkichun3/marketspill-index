@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-19T15:30:42Z",
+ "generated_at": "2026-12-19T16:27:19Z",
  "featured": null,
  "latest_tickers": [
   "DAL",
@@ -14,6 +14,48 @@
   "ANET"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/westinghouse-air-brake-deninno-6000-shares-exchange-fund",
+   "title": "Westinghouse Air Brake's general counsel put 6,000 shares into an exchange fund.",
+   "subtitle": "David L. DeNinno of Westinghouse Air Brake Technologies (WAB) contributed 6,000 shares valued at $277.84 each, $1,667,040 in all, on Dec. 17 and reported it the next day.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "WAB"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 55,
+   "impact_reason": "discretionary sale of $1,667,040",
+   "search_text": "Westinghouse Air Brake's general counsel put 6,000 shares into an exchange fund. WAB WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP David L. DeNinno",
+   "reviewed_at": "2026-12-19T15:30:42Z",
+   "published_at": "2026-12-19T16:55:30Z",
+   "published_at_et": "Dec. 19, 2026, 11:55 a.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/bilibili-ceo-rui-chen-sold-2-5-million-shares",
+   "title": "Bilibili's CEO sold 2.5 million shares and kept 62,193 on that line.",
+   "subtitle": "Rui Chen sold Class Z shares of Bilibili (BILI) at $12.38 on Dec. 17, about $31 million in a single row.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "BILI"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 65,
+   "impact_reason": "discretionary sale of $30,950,000",
+   "search_text": "Bilibili's CEO sold 2.5 million shares and kept 62,193 on that line. BILI Bilibili Inc. Rui Chen",
+   "reviewed_at": "2026-12-19T15:28:46Z",
+   "published_at": "2026-12-19T16:35:30Z",
+   "published_at_et": "Dec. 19, 2026, 11:35 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/berkshire-delta-dal-308-million-buy-three-days",
    "title": "Berkshire bought $308 million of Delta stock in three days and filed the same night.",
