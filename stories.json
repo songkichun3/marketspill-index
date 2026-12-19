@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-19T00:31:05Z",
+ "generated_at": "2026-12-19T01:24:36Z",
  "featured": {
   "url": "https://www.marketspill.com/p/rep-gilbert-cisneros-80-trades-one-house-report",
   "title": "Rep. Gilbert Cisneros reported 80 trades in one filing, 39 of them on Nov. 20.",
@@ -97,16 +97,38 @@
   "updated_at": null
  },
  "latest_tickers": [
+  "OKTA",
   "MU",
   "ABNB",
   "ADBE",
   "AMD",
   "APP",
   "ANET",
-  "CSCO",
-  "COIN"
+  "CSCO"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/okta-cfo-tighe-planned-sale-57000-shares",
+   "title": "Okta's CFO sold exactly 57,000 shares for $11.8 million. A July plan set the terms.",
+   "subtitle": "Brett Tighe, Okta (OKTA) chief financial officer, sold 43% of his common stake on Dec. 16, 2026, in 18 lots at weighted average prices between about $203 and $211 a share; the report reached the SEC two business days later.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales",
+    "OKTA"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "OKTA"
+   ],
+   "signal": "Planned sale (10b5-1)",
+   "impact_score": 40,
+   "impact_reason": "planned sale",
+   "search_text": "Okta's CFO sold exactly 57,000 shares for $11.8 million. A July plan set the terms. OKTA Okta, Inc. Brett Tighe",
+   "reviewed_at": "2026-12-19T00:31:05Z",
+   "published_at": "2026-12-19T01:36:06Z",
+   "published_at_et": "Dec. 18, 2026, 8:36 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/samsara-andreessen-trust-sold-600000-shares",
    "title": "A trust with Marc Andreessen as trustee sold exactly 600,000 Samsara shares in two days.",
