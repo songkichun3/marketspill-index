@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-20T00:53:58Z",
+ "generated_at": "2026-12-20T04:24:14Z",
  "featured": null,
  "latest_tickers": [
   "DAL",
@@ -14,6 +14,48 @@
   "ANET"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/via-transportation-ceo-ramot-sale-rsu-taxes",
+   "title": "Via's CEO sold 58,607 shares for $2.2 million. The footnote says it covered taxes.",
+   "subtitle": "Daniel Ramot of Via Transportation (VIA) sold at a weighted average of $37.99 on Dec. 16, then on Dec. 18 swapped 92,269 Class A shares into Class B and kept 2,270,081 Class A shares.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "VIA"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 55,
+   "impact_reason": "discretionary sale of $2,226,480",
+   "search_text": "Via's CEO sold 58,607 shares for $2.2 million. The footnote says it covered taxes. VIA Via Transportation, Inc. Daniel Ramot",
+   "reviewed_at": "2026-12-20T00:53:57Z",
+   "published_at": "2026-12-20T01:58:00Z",
+   "published_at_et": "Dec. 19, 2026, 8:58 p.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/x-energy-ceo-sold-350000-shares-home-purchase",
+   "title": "X-Energy's CEO sold 350,000 shares to fund a home purchase, the filing says.",
+   "subtitle": "The X-Energy (XE) chief executive sold 9.3% of a 3,747,170-share stake at a weighted average of $8.41 on Dec. 16, 2026, for $2,943,500, and the Form 4 arrived two business days later.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "XE"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 55,
+   "impact_reason": "discretionary sale of $2,943,500",
+   "search_text": "X-Energy's CEO sold 350,000 shares to fund a home purchase, the filing says. XE X-Energy, Inc. SELL JEFFREY CLAY",
+   "reviewed_at": "2026-12-20T00:51:28Z",
+   "published_at": "2026-12-20T01:37:00Z",
+   "published_at_et": "Dec. 19, 2026, 8:37 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/viavi-cfo-daskal-sold-115361-shares-half-stake",
    "title": "Viavi's CFO sold 115,361 shares in one day. That is 48.7% of what he held.",
