@@ -1,11 +1,11 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-21T15:26:30Z",
+ "generated_at": "2026-12-21T16:24:24Z",
  "featured": null,
  "latest_tickers": [
-  "LI",
   "NVDA",
+  "LI",
   "MU",
   "ORCL",
   "AMD",
@@ -14,6 +14,28 @@
   "SPCX"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/nvidia-nvda-wallstreetbets-mentions-170-weekend-base",
+   "title": "Nvidia mentions on WallStreetBets hit 170, about four times a weekend's count.",
+   "subtitle": "Nvidia (NVDA) drew 170 mentions in the 24 hours to 10:24 a.m. ET on Dec. 21, up from 41 a day earlier, and kept the No. 1 rank it already held.",
+   "tags": [
+    "Reddit WSB",
+    "WSB Trending",
+    "NVDA"
+   ],
+   "category": "Reddit WSB",
+   "tickers": [
+    "NVDA"
+   ],
+   "signal": "Attention spike",
+   "impact_score": 30,
+   "impact_reason": "attention spike",
+   "search_text": "Nvidia mentions on WallStreetBets hit 170, about four times a weekend's count. NVDA NVIDIA",
+   "reviewed_at": "2026-12-21T15:26:29Z",
+   "published_at": "2026-12-21T16:35:30Z",
+   "published_at_et": "Dec. 21, 2026, 11:35 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/tronox-cfo-srivisal-170000-share-buy",
    "title": "Tronox's CFO bought 170,000 shares on Dec. 18, a 54% top-up on his stake.",
