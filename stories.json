@@ -1,19 +1,50 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-21T04:24:49Z",
+ "generated_at": "2026-12-21T10:24:17Z",
  "featured": null,
  "latest_tickers": [
-  "DAL",
-  "OKTA",
+  "NVDA",
   "MU",
-  "ABNB",
-  "ADBE",
+  "ORCL",
   "AMD",
-  "APP",
-  "ANET"
+  "GOOG",
+  "TSLA",
+  "SPCX",
+  "DAL"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/wsb-vs-insiders-2026-12-20",
+   "title": "NVIDIA led r/wallstreetbets with 3,475 mentions, Dec. 14 to 20. Its insiders sold $316.4 million in 90 days and bought nothing.",
+   "subtitle": "WSB vs. Insiders: the 8 most-mentioned tickers on r/wallstreetbets, Dec. 14 to 20, each against 90 days of insider filings (Form 4).",
+   "tags": [
+    "Reddit WSB",
+    "WSB vs. Insiders",
+    "NVDA",
+    "MU",
+    "ORCL"
+   ],
+   "category": "Reddit WSB",
+   "tickers": [
+    "NVDA",
+    "MU",
+    "ORCL",
+    "AMD",
+    "GOOG",
+    "TSLA",
+    "SPCX",
+    "SNDK"
+   ],
+   "signal": "Weekly ledger",
+   "impact_score": 68,
+   "impact_reason": "weekly WSB vs. Insiders table",
+   "search_text": "NVIDIA led r/wallstreetbets with 3,475 mentions, Dec. 14 to 20. Its insiders sold $316.4 million in 90 days and bought nothing. NVDA MU ORCL AMD GOOG TSLA SPCX SNDK",
+   "reviewed_at": "2026-12-21T04:24:49Z",
+   "published_at": "2026-12-21T05:35:30Z",
+   "published_at_et": "Dec. 21, 2026, 12:35 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/via-transportation-ceo-ramot-sale-rsu-taxes",
    "title": "Via's CEO sold 58,607 shares for $2.2 million. The footnote says it covered taxes.",
