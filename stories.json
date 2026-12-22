@@ -1,19 +1,103 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-22T18:25:02Z",
+ "generated_at": "2026-12-22T19:24:36Z",
  "featured": null,
  "latest_tickers": [
-  "AMD",
+  "DE",
+  "GOOG",
+  "AMZN",
   "AXP",
-  "AAPL",
+  "ANT",
   "AMAT",
-  "ADSK",
-  "BKNG",
-  "AVGO",
-  "CAT"
+  "BRK.B",
+  "AVGO"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/dcvc-sold-400000-agility-robotics-shares",
+   "title": "DCVC sold 400,000 Agility Robotics (AGLT) shares. It still holds 31.6 million.",
+   "subtitle": "The 10% owner's one-row insider filing shows a Dec. 17 sale at a weighted average of $12.57, worth $5,028,000.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "AGLT"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 55,
+   "impact_reason": "discretionary sale of $5,028,000",
+   "search_text": "DCVC sold 400,000 Agility Robotics (AGLT) shares. It still holds 31.6 million. AGLT Agility Robotics, Inc. DCVC V GP, LLC",
+   "reviewed_at": "2026-12-22T17:32:55Z",
+   "published_at": "2026-12-22T19:25:39Z",
+   "published_at_et": "Dec. 22, 2026, 2:25 p.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/deere-cory-reed-planned-sale-18789-shares",
+   "title": "Deere's Cory Reed sold 18,789 shares for $11.7 million under an August trading plan.",
+   "subtitle": "The Deere (DE) president exercised 18,789 options for about $4.2 million and sold them the same day at $622.03 on Dec. 21; the Form 4 arrived one business day later.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "DE"
+   ],
+   "signal": "Planned sale (10b5-1)",
+   "impact_score": 40,
+   "impact_reason": "planned sale",
+   "search_text": "Deere's Cory Reed sold 18,789 shares for $11.7 million under an August trading plan. DE DEERE & CO Cory J. Reed",
+   "reviewed_at": "2026-12-22T17:30:09Z",
+   "published_at": "2026-12-22T18:56:00Z",
+   "published_at_et": "Dec. 22, 2026, 1:56 p.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/moskowitz-37-november-trades-amazon-sale",
+   "title": "37 November trades, one at $100,001 or more. Rep. Jared Moskowitz filed on day 45.",
+   "subtitle": "An Amazon (AMZN) partial sale of $100,001 to $250,000 on Nov. 6 is the biggest of 26 buys and 11 sales, 18 of them in a dependent child's accounts.",
+   "tags": [
+    "Congress",
+    "GOOG",
+    "AMZN",
+    "AXP"
+   ],
+   "category": "Congress",
+   "tickers": [
+    "GOOG",
+    "AMZN",
+    "AXP",
+    "ANT",
+    "AMAT",
+    "BRK.B",
+    "AVGO",
+    "CASY",
+    "CTAS",
+    "KO",
+    "HCA",
+    "HONA",
+    "LUMN",
+    "MNST",
+    "PANW",
+    "CRM",
+    "SEIC",
+    "SPCX",
+    "TRV",
+    "UNH"
+   ],
+   "signal": "Mixed buys and sales",
+   "impact_score": 75,
+   "impact_reason": "37 stock transactions in one report",
+   "search_text": "37 November trades, one at $100,001 or more. Rep. Jared Moskowitz filed on day 45. GOOG AMZN AXP ANT AMAT BRK.B AVGO CASY CTAS KO HCA HONA LUMN MNST PANW CRM SEIC SPCX TRV UNH Jared Moskowitz",
+   "reviewed_at": "2026-12-22T17:28:28Z",
+   "published_at": "2026-12-22T18:36:00Z",
+   "published_at_et": "Dec. 22, 2026, 1:36 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/bluerock-bpre-kamfar-partnership-bought-230000-shares",
    "title": "A director's partnership bought 230,000 Bluerock shares in two days.",
