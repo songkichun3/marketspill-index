@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-22T02:10:00Z",
+ "generated_at": "2026-12-22T07:26:52Z",
  "featured": null,
  "latest_tickers": [
   "AMD",
@@ -14,6 +14,48 @@
   "CAT"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/corcept-cort-chief-business-officer-sold-15000-shares-trust",
+   "title": "Corcept's chief business officer sold exactly 15,000 shares. The trust now holds none.",
+   "subtitle": "The two sales on Dec. 17 and 18 brought about $1.2 million at $80.49 to $80.75 a share, a 16.9% cut to the Corcept Therapeutics (CORT) stake held before the trade.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "CORT"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 55,
+   "impact_reason": "discretionary sale of $1,208,390",
+   "search_text": "Corcept's chief business officer sold exactly 15,000 shares. The trust now holds none. CORT CORCEPT THERAPEUTICS INC Robb Gary Charles",
+   "reviewed_at": "2026-12-22T02:09:59Z",
+   "published_at": "2026-12-22T07:27:57Z",
+   "published_at_et": "Dec. 22, 2026, 2:27 a.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/danaos-cfo-chatzis-sold-8794-shares-kept-50000",
+   "title": "Danaos CFO sold 8,794 shares over two days. The stake left is exactly 50,000.",
+   "subtitle": "Evangelos Chatzis, finance chief at Danaos (DAC), sold about $1.28 million of stock on Dec. 17 and 18, a 15% trim of the 58,794 shares he held before the sales.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "DAC"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 55,
+   "impact_reason": "discretionary sale of $1,275,679",
+   "search_text": "Danaos CFO sold 8,794 shares over two days. The stake left is exactly 50,000. DAC Danaos Corp Evangelos Chatzis",
+   "reviewed_at": "2026-12-22T02:07:02Z",
+   "published_at": "2026-12-22T07:27:52Z",
+   "published_at_et": "Dec. 22, 2026, 2:27 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/voss-capital-flywire-sale-below-10-percent",
    "title": "Voss Capital sold 1.6 million Flywire shares and dropped below the 10% line.",
