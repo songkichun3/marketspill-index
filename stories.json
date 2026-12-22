@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-22T13:56:17Z",
+ "generated_at": "2026-12-22T17:32:55Z",
  "featured": null,
  "latest_tickers": [
   "AMD",
@@ -14,6 +14,48 @@
   "CAT"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/bluerock-bpre-kamfar-partnership-bought-230000-shares",
+   "title": "A director's partnership bought 230,000 Bluerock shares in two days.",
+   "subtitle": "Ramin Kamfar's Form 4 reports $2.7 million in open-market buys of Bluerock Private Real Estate Fund (BPRE) on Dec. 17 and 18 through Bluerock Industrial Holdings, LP, a 5.5% top-up on the 4,192,986 shares the partnership held before.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "BPRE"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 70,
+   "impact_reason": "open-market buy of $2,701,356",
+   "search_text": "A director's partnership bought 230,000 Bluerock shares in two days. BPRE Bluerock Private Real Estate Fund Ramin Kamfar",
+   "reviewed_at": "2026-12-22T13:56:17Z",
+   "published_at": "2026-12-22T17:34:01Z",
+   "published_at_et": "Dec. 22, 2026, 12:34 p.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/star-bulk-sblk-director-karellis-sold-2000-shares-form-4",
+   "title": "Star Bulk filing shows 2,000 shares sold at $56,340 each. The footnote says 26.31 euros.",
+   "subtitle": "Director Nikolaos Karellis reported selling 2,000 Star Bulk Carriers (SBLK) shares on Euronext Athens on Dec. 21, a 20.9% cut of a 9,580-share stake, in a Form 4 filed the next morning.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "SBLK"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 65,
+   "impact_reason": "discretionary sale of $112,680,000",
+   "search_text": "Star Bulk filing shows 2,000 shares sold at $56,340 each. The footnote says 26.31 euros. SBLK Star Bulk Carriers Corp. Nikolaos Karellis",
+   "reviewed_at": "2026-12-22T13:54:39Z",
+   "published_at": "2026-12-22T17:33:56Z",
+   "published_at_et": "Dec. 22, 2026, 12:33 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/corcept-cort-chief-business-officer-sold-15000-shares-trust",
    "title": "Corcept's chief business officer sold exactly 15,000 shares. The trust now holds none.",
