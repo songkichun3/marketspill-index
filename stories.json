@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-21T23:29:44Z",
+ "generated_at": "2026-12-22T02:10:00Z",
  "featured": null,
  "latest_tickers": [
   "AMD",
@@ -14,6 +14,47 @@
   "CAT"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/voss-capital-flywire-sale-below-10-percent",
+   "title": "Voss Capital sold 1.6 million Flywire shares and dropped below the 10% line.",
+   "subtitle": "Six sales on Dec. 17 and 18 moved $35.6 million of Flywire (FLYW) stock at weighted average prices of $22.11 and $22.20, leaving 12,182,126 shares across three Voss accounts.",
+   "tags": [
+    "SEC Insiders"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "FLYW"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 65,
+   "impact_reason": "discretionary sale of $35,584,033",
+   "search_text": "Voss Capital sold 1.6 million Flywire shares and dropped below the 10% line. FLYW Flywire Corp Voss Capital, LP",
+   "reviewed_at": "2026-12-21T23:29:44Z",
+   "published_at": "2026-12-22T00:56:00Z",
+   "published_at_et": "Dec. 21, 2026, 7:56 p.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/nelnet-dunlap-shares-spouse-trusts-promissory-notes",
+   "title": "1.18 million Nelnet shares changed hands at $108.115. The stake stayed at 1.87 million.",
+   "subtitle": "Executive Chairman Michael S. Dunlap reported 15 sales and 15 matching purchases of Nelnet (NNI) stock on Dec. 17, each side $127,309,683.04 at $108.115 a share, and the same owner reported both sides.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "NNI"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 70,
+   "impact_reason": "open-market buy of $127,309,683",
+   "search_text": "1.18 million Nelnet shares changed hands at $108.115. The stake stayed at 1.87 million. NNI NELNET INC Michael S. Dunlap",
+   "reviewed_at": "2026-12-21T23:27:26Z",
+   "published_at": "2026-12-22T00:36:00Z",
+   "published_at_et": "Dec. 21, 2026, 7:36 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/coliseum-uti-director-buy-67163-shares",
    "title": "Coliseum bought 67,163 UTI shares, a 2.7% top-up. The form came two business days later.",
