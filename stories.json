@@ -1,19 +1,83 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-23T11:28:50Z",
- "featured": null,
+ "generated_at": "2026-12-23T12:33:32Z",
+ "featured": {
+  "url": "https://www.marketspill.com/p/taiwan-semiconductor-vp-yuan-bought-1000-shares",
+  "title": "A Taiwan Semiconductor VP bought 1,000 shares. A second VP bought 300 the day before.",
+  "subtitle": "Lipen Yuan's $62,850 open-market buy in Taiwan Semiconductor (TSM) was an 8.8% top-up on an 11,427-share stake, filed one business day later.",
+  "tags": [
+   "SEC Insiders",
+   "Insider Buys",
+   "TSM"
+  ],
+  "category": "SEC Insiders",
+  "tickers": [
+   "TSM"
+  ],
+  "signal": "Discretionary buy",
+  "impact_score": 85,
+  "impact_reason": "cluster buying",
+  "search_text": "A Taiwan Semiconductor VP bought 1,000 shares. A second VP bought 300 the day before. TSM TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD Lipen Yuan",
+  "reviewed_at": "2026-12-23T11:27:02Z",
+  "published_at": "2026-12-23T12:36:30Z",
+  "published_at_et": "Dec. 23, 2026, 7:36 a.m. ET",
+  "updated_at": null
+ },
  "latest_tickers": [
+  "TSM",
   "DE",
   "GOOG",
   "AMZN",
   "AXP",
   "ANT",
   "AMAT",
-  "BRK.B",
-  "AVGO"
+  "BRK.B"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/greenwich-lifesciences-ceo-hallock-bought-62305-shares",
+   "title": "Greenwich LifeSciences' CEO bought 62,305 shares, a 15.7% top-up on his trust's stake.",
+   "subtitle": "The Greenwich LifeSciences (GLSI) chief paid $16.05 a share on Dec. 21, a total of $999,995.25, through a family revocable trust.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "GLSI"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 60,
+   "impact_reason": "open-market buy of $999,995",
+   "search_text": "Greenwich LifeSciences' CEO bought 62,305 shares, a 15.7% top-up on his trust's stake. GLSI Greenwich LifeSciences, Inc. Kenneth Hallock",
+   "reviewed_at": "2026-12-23T11:28:50Z",
+   "published_at": "2026-12-23T12:56:30Z",
+   "published_at_et": "Dec. 23, 2026, 7:56 a.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/taiwan-semiconductor-vp-yuan-bought-1000-shares",
+   "title": "A Taiwan Semiconductor VP bought 1,000 shares. A second VP bought 300 the day before.",
+   "subtitle": "Lipen Yuan's $62,850 open-market buy in Taiwan Semiconductor (TSM) was an 8.8% top-up on an 11,427-share stake, filed one business day later.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys",
+    "TSM"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "TSM"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 85,
+   "impact_reason": "cluster buying",
+   "search_text": "A Taiwan Semiconductor VP bought 1,000 shares. A second VP bought 300 the day before. TSM TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD Lipen Yuan",
+   "reviewed_at": "2026-12-23T11:27:02Z",
+   "published_at": "2026-12-23T12:36:30Z",
+   "published_at_et": "Dec. 23, 2026, 7:36 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/pershing-square-usa-director-bakst-buys-13580-shares",
    "title": "Pershing Square USA director Evan Bakst bought 13,580 shares and filed the same day.",
