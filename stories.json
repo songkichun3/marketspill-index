@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-23T01:28:25Z",
+ "generated_at": "2026-12-23T03:16:55Z",
  "featured": null,
  "latest_tickers": [
   "DE",
@@ -14,6 +14,48 @@
   "AVGO"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/pershing-square-usa-director-bakst-buys-13580-shares",
+   "title": "Pershing Square USA director Evan Bakst bought 13,580 shares and filed the same day.",
+   "subtitle": "The Dec. 22 open-market buy at $36.82 a share came to $500,015.60 and is Bakst's first reported stake in Pershing Square USA (PSUS).",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "PSUS"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 60,
+   "impact_reason": "open-market buy of $500,016",
+   "search_text": "Pershing Square USA director Evan Bakst bought 13,580 shares and filed the same day. PSUS Pershing Square USA, Ltd. Evan Bakst",
+   "reviewed_at": "2026-12-23T01:28:25Z",
+   "published_at": "2026-12-23T02:56:00Z",
+   "published_at_et": "Dec. 22, 2026, 9:56 p.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/unfi-chief-commercial-officer-sold-21500-shares",
+   "title": "UNFI's commercial chief sold 21,500 shares. The other 49,357 were withheld for taxes.",
+   "subtitle": "The chief commercial officer of United Natural Foods (UNFI) sold about $1.18 million of stock at $54.99 on Dec. 21, a 16.3% cut from the stake held before the sale.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "UNFI"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 55,
+   "impact_reason": "discretionary sale of $1,182,285",
+   "search_text": "UNFI's commercial chief sold 21,500 shares. The other 49,357 were withheld for taxes. UNFI UNITED NATURAL FOODS INC Martin Louis Anthony",
+   "reviewed_at": "2026-12-23T01:26:59Z",
+   "published_at": "2026-12-23T02:36:00Z",
+   "published_at_et": "Dec. 22, 2026, 9:36 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/baker-bros-kodiak-1-3-million-share-buy",
    "title": "Baker Bros. bought 1.3 million Kodiak shares at $126. Some came from the CEO and CFO.",
