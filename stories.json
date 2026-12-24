@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-24T03:17:15Z",
+ "generated_at": "2026-12-24T06:24:23Z",
  "featured": {
   "url": "https://www.marketspill.com/p/rep-mcbath-2925-stock-trades-one-house-report",
   "title": "Rep. Lucia Kay McBath reported 2,925 stock trades at once. The oldest is from 2019.",
@@ -41,16 +41,59 @@
   "updated_at": null
  },
  "latest_tickers": [
+  "XPEV",
+  "SPCX",
   "CRWD",
   "MU",
   "AAPL",
   "NVDA",
   "MSFT",
-  "GOOGL",
-  "XOM",
-  "UNH"
+  "GOOGL"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/xpeng-xpev-co-president-sold-2-million-shares-hong-kong",
+   "title": "XPeng co-president sold exactly 2 million shares in Hong Kong, a 5.3% trim.",
+   "subtitle": "Gu Brian Hongdi, vice chairman and co-president of XPeng (XPEV), sold 2,000,000 Class A shares for about $10.1 million on Dec. 21, 2026, and still holds 35,405,185.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "XPEV"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 65,
+   "impact_reason": "discretionary sale of $10,120,000",
+   "search_text": "XPeng co-president sold exactly 2 million shares in Hong Kong, a 5.3% trim. XPEV XPENG INC. Gu Brian Hongdi",
+   "reviewed_at": "2026-12-24T03:17:15Z",
+   "published_at": "2026-12-24T04:00:00Z",
+   "published_at_et": "Dec. 23, 2026, 11 p.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/shotwell-spcx-planned-sale-123970-shares",
+   "title": "Gwynne Shotwell sold 123,970 shares for $18.9 million, matching her option exercises.",
+   "subtitle": "The President and COO of Space Exploration Technologies (SPCX) exercised options at $8.3998 to $19.40 on Dec. 21 and sold the same shares at $151.66 to $156.28 under a pre-set trading plan.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales",
+    "SPCX"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "SPCX"
+   ],
+   "signal": "Planned sale (10b5-1)",
+   "impact_score": 40,
+   "impact_reason": "planned sale",
+   "search_text": "Gwynne Shotwell sold 123,970 shares for $18.9 million, matching her option exercises. SPCX SPACE EXPLORATION TECHNOLOGIES CORP Gwynne Shotwell",
+   "reviewed_at": "2026-12-24T03:14:47Z",
+   "published_at": "2026-12-24T03:40:00Z",
+   "published_at_et": "Dec. 23, 2026, 10:40 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/crowdstrike-president-sentonas-sold-48860-shares",
    "title": "CrowdStrike's president sold 48,860 shares. No trading plan is marked on the form.",
