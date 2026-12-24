@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-24T11:29:13Z",
+ "generated_at": "2026-12-24T12:27:30Z",
  "featured": {
   "url": "https://www.marketspill.com/p/rep-mcbath-2925-stock-trades-one-house-report",
   "title": "Rep. Lucia Kay McBath reported 2,925 stock trades at once. The oldest is from 2019.",
@@ -51,6 +51,48 @@
   "GOOGL"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/pulse-biosciences-cto-uecker-option-exercise-sale",
+   "title": "Pulse Biosciences' CTO exercised 200,000 options and sold the shares the same day.",
+   "subtitle": "Darrin Uecker of Pulse Biosciences (PLSE) sold 200,000 shares for $9,202,000 on Dec. 22, the same day he exercised options at $30.99 that expire June 7, 2027.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "PLSE"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 55,
+   "impact_reason": "discretionary sale of $9,202,000",
+   "search_text": "Pulse Biosciences' CTO exercised 200,000 options and sold the shares the same day. PLSE PULSE BIOSCIENCES, INC. Darrin Uecker",
+   "reviewed_at": "2026-12-24T11:29:13Z",
+   "published_at": "2026-12-24T12:56:00Z",
+   "published_at_et": "Dec. 24, 2026, 7:56 a.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/dianthus-ceo-garcia-option-exercise-sale-200000-shares",
+   "title": "Dianthus's CEO sold 200,000 shares in three days. Options supplied all 200,000.",
+   "subtitle": "Marino Garcia exercised options on 200,000 Dianthus Therapeutics (DNTH) shares at $6.70 to $17.88 and sold them for $20,257,315, a 75.4% cut of the stake counted before the sales.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "DNTH"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 65,
+   "impact_reason": "discretionary sale of $20,257,315",
+   "search_text": "Dianthus's CEO sold 200,000 shares in three days. Options supplied all 200,000. DNTH Dianthus Therapeutics, Inc. /DE/ Marino Garcia",
+   "reviewed_at": "2026-12-24T11:27:13Z",
+   "published_at": "2026-12-24T12:36:00Z",
+   "published_at_et": "Dec. 24, 2026, 7:36 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/xpeng-xpev-co-president-sold-2-million-shares-hong-kong",
    "title": "XPeng co-president sold exactly 2 million shares in Hong Kong, a 5.3% trim.",
