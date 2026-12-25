@@ -1,45 +1,8 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-25T16:24:15Z",
- "featured": {
-  "url": "https://www.marketspill.com/p/rep-mcbath-2925-stock-trades-one-house-report",
-  "title": "Rep. Lucia Kay McBath reported 2,925 stock trades at once. The oldest is from 2019.",
-  "subtitle": "The House report, filed Dec. 22, 2026, covers trades from Aug. 23, 2019 to Nov. 30, 2026, nearly all in $1,001 to $15,000 lots in names like Apple (AAPL), Nvidia (NVDA) and Microsoft (MSFT).",
-  "tags": [
-   "Congress",
-   "Policy Watch",
-   "AAPL",
-   "NVDA",
-   "MSFT"
-  ],
-  "category": "Congress",
-  "tickers": [
-   "AAPL",
-   "NVDA",
-   "MSFT",
-   "GOOGL",
-   "XOM",
-   "UNH",
-   "DAL",
-   "QCOM",
-   "SHEL",
-   "KVUE",
-   "CCL",
-   "GM",
-   "F",
-   "SBAC",
-   "ZTS"
-  ],
-  "signal": "Mixed buys and sales",
-  "impact_score": 100,
-  "impact_reason": "filed 2678 days after the trade",
-  "search_text": "Rep. Lucia Kay McBath reported 2,925 stock trades at once. The oldest is from 2019. AAPL NVDA MSFT GOOGL XOM UNH DAL QCOM SHEL KVUE CCL GM F SBAC ZTS Lucia Kay McBath",
-  "reviewed_at": "2026-12-23T16:34:35Z",
-  "published_at": "2026-12-23T17:57:00Z",
-  "published_at_et": "Dec. 23, 2026, 12:57 p.m. ET",
-  "updated_at": null
- },
+ "generated_at": "2026-12-25T17:12:52Z",
+ "featured": null,
  "latest_tickers": [
   "XPEV",
   "SPCX",
