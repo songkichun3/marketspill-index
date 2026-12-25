@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-25T01:26:29Z",
+ "generated_at": "2026-12-25T03:01:40Z",
  "featured": {
   "url": "https://www.marketspill.com/p/rep-mcbath-2925-stock-trades-one-house-report",
   "title": "Rep. Lucia Kay McBath reported 2,925 stock trades at once. The oldest is from 2019.",
@@ -51,6 +51,28 @@
   "GOOGL"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/bluerock-bpre-kamfar-partnership-buys-215000-shares",
+   "title": "A Bluerock director's partnership bought 215,000 shares in three December days.",
+   "subtitle": "Ramin Kamfar's partnership paid about $2.48 million for the Bluerock Private Real Estate Fund (BPRE) shares, a 4.9% top-up on a 4.42 million-share stake.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys",
+    "BPRE"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "BPRE"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 70,
+   "impact_reason": "open-market buy of $2,482,806",
+   "search_text": "A Bluerock director's partnership bought 215,000 shares in three December days. BPRE Bluerock Private Real Estate Fund Ramin Kamfar",
+   "reviewed_at": "2026-12-25T01:26:29Z",
+   "published_at": "2026-12-25T02:36:00Z",
+   "published_at_et": "Dec. 24, 2026, 9:36 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/pulse-biosciences-cto-uecker-option-exercise-sale",
    "title": "Pulse Biosciences' CTO exercised 200,000 options and sold the shares the same day.",
