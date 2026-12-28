@@ -1,19 +1,50 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-28T04:25:02Z",
+ "generated_at": "2026-12-28T10:24:15Z",
  "featured": null,
  "latest_tickers": [
-  "XPEV",
-  "SPCX",
-  "CRWD",
-  "MU",
-  "AAPL",
   "NVDA",
-  "MSFT",
-  "GOOGL"
+  "MU",
+  "SPCX",
+  "AMD",
+  "GOOG",
+  "GOOGL",
+  "MSTR",
+  "XPEV"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/wsb-vs-insiders-2026-12-27",
+   "title": "NVIDIA led r/wallstreetbets with 1,044 mentions, Dec. 21 to 27. Its insiders sold $9.5 million in 90 days and bought nothing.",
+   "subtitle": "WSB vs. Insiders: the 8 most-mentioned tickers on r/wallstreetbets, Dec. 21 to 27, each against 90 days of insider filings (Form 4).",
+   "tags": [
+    "Reddit WSB",
+    "WSB vs. Insiders",
+    "NVDA",
+    "MU",
+    "SPCX"
+   ],
+   "category": "Reddit WSB",
+   "tickers": [
+    "NVDA",
+    "MU",
+    "SPCX",
+    "AMD",
+    "ASTS",
+    "GOOG",
+    "GOOGL",
+    "MSTR"
+   ],
+   "signal": "Weekly ledger",
+   "impact_score": 68,
+   "impact_reason": "weekly WSB vs. Insiders table",
+   "search_text": "NVIDIA led r/wallstreetbets with 1,044 mentions, Dec. 21 to 27. Its insiders sold $9.5 million in 90 days and bought nothing. NVDA MU SPCX AMD ASTS GOOG GOOGL MSTR",
+   "reviewed_at": "2026-12-28T04:25:01Z",
+   "published_at": "2026-12-28T05:36:00Z",
+   "published_at_et": "Dec. 28, 2026, 12:36 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/bluerock-bpre-kamfar-partnership-buys-215000-shares",
    "title": "A Bluerock director's partnership bought 215,000 shares in three December days.",
