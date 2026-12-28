@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-28T14:26:44Z",
+ "generated_at": "2026-12-28T15:24:43Z",
  "featured": null,
  "latest_tickers": [
   "NVDA",
@@ -14,6 +14,27 @@
   "XPEV"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/finvolution-director-zhang-sold-2-55-million-shares",
+   "title": "A FinVolution director sold 2.55 million shares, 13.4% of his stake, in two lots.",
+   "subtitle": "Jun Zhang's holding company, Metallica Holding Limited, sold 1,275,000 Class A shares of FinVolution Group (FINV) on Dec. 22 and again on Dec. 23, at $0.58 and $0.59, for $1,491,750 in all.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "FINV"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 55,
+   "impact_reason": "discretionary sale of $1,491,750",
+   "search_text": "A FinVolution director sold 2.55 million shares, 13.4% of his stake, in two lots. FINV FinVolution Group Jun Zhang",
+   "reviewed_at": "2026-12-28T14:26:44Z",
+   "published_at": "2026-12-28T15:37:00Z",
+   "published_at_et": "Dec. 28, 2026, 10:37 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/enlight-enlt-liposcak-option-exercise-sale",
    "title": "An Enlight manager exercised 20,000 options and sold the 13,715 shares the same day.",
