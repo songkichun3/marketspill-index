@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-28T12:28:17Z",
+ "generated_at": "2026-12-28T14:26:44Z",
  "featured": null,
  "latest_tickers": [
   "NVDA",
@@ -14,6 +14,27 @@
   "XPEV"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/enlight-enlt-liposcak-option-exercise-sale",
+   "title": "An Enlight manager exercised 20,000 options and sold the 13,715 shares the same day.",
+   "subtitle": "Marko Liposcak, general manager of Enlight EU, sold Enlight Renewable Energy (ENLT) stock for $1,098,601.67 on Dec. 23, 2026.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "ENLT"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 55,
+   "impact_reason": "discretionary sale of $1,098,602",
+   "search_text": "An Enlight manager exercised 20,000 options and sold the 13,715 shares the same day. ENLT Enlight Renewable Energy Ltd. Marko Liposcak",
+   "reviewed_at": "2026-12-28T12:28:17Z",
+   "published_at": "2026-12-28T13:37:00Z",
+   "published_at_et": "Dec. 28, 2026, 8:37 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/wsb-vs-insiders-2026-12-27",
    "title": "NVIDIA led r/wallstreetbets with 1,044 mentions, Dec. 21 to 27. Its insiders sold $9.5 million in 90 days and bought nothing.",
