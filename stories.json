@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-28T16:26:43Z",
+ "generated_at": "2026-12-28T17:29:09Z",
  "featured": null,
  "latest_tickers": [
   "NVDA",
@@ -14,6 +14,27 @@
   "XPEV"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/diamedica-dmac-trill-ab-bought-1-56-million-shares",
+   "title": "A 10% holder bought 1.56 million DiaMedica shares. The filing came 33 days later.",
+   "subtitle": "Trill AB paid $12,461,250, or $7.9752 a share, for DiaMedica Therapeutics (DMAC) stock on Nov. 25 and reported it on Dec. 28.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "DMAC"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 70,
+   "impact_reason": "open-market buy of $12,461,250",
+   "search_text": "A 10% holder bought 1.56 million DiaMedica shares. The filing came 33 days later. DMAC DiaMedica Therapeutics Inc. Ab Trill",
+   "reviewed_at": "2026-12-28T16:26:43Z",
+   "published_at": "2026-12-28T17:36:00Z",
+   "published_at_et": "Dec. 28, 2026, 12:36 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/finvolution-director-zhang-sold-2-55-million-shares",
    "title": "A FinVolution director sold 2.55 million shares, 13.4% of his stake, in two lots.",
