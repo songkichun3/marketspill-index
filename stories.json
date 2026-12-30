@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-30T01:27:51Z",
+ "generated_at": "2026-12-30T03:24:23Z",
  "featured": null,
  "latest_tickers": [
   "DRI",
@@ -14,6 +14,27 @@
   "GOOG"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/nu-holdings-us-ceo-sold-250000-shares-gifted-420000",
+   "title": "Nu Holdings' US CEO sold 250,000 shares for $3.4 million, then gifted 420,000 more.",
+   "subtitle": "The Nu Holdings (NU) filing shows a Dec. 24 sale at a weighted average of $13.4536 and a Dec. 28 gift to a trust-owned entity, reported Dec. 29 inside the two-business-day deadline.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "NU"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 55,
+   "impact_reason": "discretionary sale of $3,363,400",
+   "search_text": "Nu Holdings' US CEO sold 250,000 shares for $3.4 million, then gifted 420,000 more. NU Nu Holdings Ltd. Junqueira Cristina Helena Zingaretti",
+   "reviewed_at": "2026-12-30T01:27:50Z",
+   "published_at": "2026-12-30T02:36:00Z",
+   "published_at_et": "Dec. 29, 2026, 9:36 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/darden-dri-burrowes-sold-33727-shares",
    "title": "Todd Burrowes sold 33,727 Darden shares on Dec. 24. That was 54.8% of his stake.",
