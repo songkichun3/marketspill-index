@@ -1,19 +1,61 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-30T11:28:45Z",
+ "generated_at": "2026-12-30T12:27:19Z",
  "featured": null,
  "latest_tickers": [
+  "PDD",
   "DRI",
   "TEAM",
   "SPY",
   "NVDA",
   "MU",
   "SPCX",
-  "AMD",
-  "GOOG"
+  "AMD"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/terawulf-ceo-prager-500000-share-sale-form-4-late",
+   "title": "TeraWulf's CEO sold 500,000 shares for $5 million. The Form 4 came a business day late.",
+   "subtitle": "Paul B. Prager's insider filing for TeraWulf (WULF) lists a 500,000-share sale at a weighted $10.0085, two warrant exercises and 650,000 shares moved into trusts, all dated Dec. 23.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "WULF"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 55,
+   "impact_reason": "discretionary sale of $5,004,250",
+   "search_text": "TeraWulf's CEO sold 500,000 shares for $5 million. The Form 4 came a business day late. WULF TERAWULF INC. Paul B. Prager",
+   "reviewed_at": "2026-12-30T11:28:45Z",
+   "published_at": "2026-12-30T12:56:44Z",
+   "published_at_et": "Dec. 30, 2026, 7:56 a.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/pdd-co-ceo-zhao-jiazhen-sold-60000-ads-options-exercise",
+   "title": "PDD's co-CEO sold 60,000 ADSs for $5.3 million, all from options exercised at 3 cents.",
+   "subtitle": "Zhao Jiazhen, co-CEO of PDD Holdings (PDD), exercised 60,000 options at $0.03 apiece on Dec. 28 and sold all 60,000 American depositary shares (ADSs) that came out of them at $88.46.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "PDD"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 55,
+   "impact_reason": "discretionary sale of $5,307,600",
+   "search_text": "PDD's co-CEO sold 60,000 ADSs for $5.3 million, all from options exercised at 3 cents. PDD PDD Holdings Inc. Zhao Jiazhen",
+   "reviewed_at": "2026-12-30T11:26:38Z",
+   "published_at": "2026-12-30T12:36:44Z",
+   "published_at_et": "Dec. 30, 2026, 7:36 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/nu-holdings-us-ceo-sold-250000-shares-gifted-420000",
    "title": "Nu Holdings' US CEO sold 250,000 shares for $3.4 million, then gifted 420,000 more.",
