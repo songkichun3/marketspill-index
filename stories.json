@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-30T14:09:37Z",
+ "generated_at": "2026-12-30T15:27:46Z",
  "featured": null,
  "latest_tickers": [
   "PDD",
@@ -14,6 +14,28 @@
   "AMD"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/ametek-speranza-sold-7670-shares-same-day-exercise",
+   "title": "Emanuela Speranza exercised 7,670 Ametek options and sold 7,670 shares the same day.",
+   "subtitle": "The Ametek (AME) chief commercial officer's sale brought in $1,850,028 at a weighted $241.20; the two option lots she exercised that day cost $134.69 and $138.46 a share.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales",
+    "AME"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "AME"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 55,
+   "impact_reason": "discretionary sale of $1,850,028",
+   "search_text": "Emanuela Speranza exercised 7,670 Ametek options and sold 7,670 shares the same day. AME AMETEK INC/ Emanuela Speranza",
+   "reviewed_at": "2026-12-30T14:09:37Z",
+   "published_at": "2026-12-30T14:37:00Z",
+   "published_at_et": "Dec. 30, 2026, 9:37 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/terawulf-ceo-prager-500000-share-sale-form-4-late",
    "title": "TeraWulf's CEO sold 500,000 shares for $5 million. The Form 4 came a business day late.",
