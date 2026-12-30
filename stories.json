@@ -1,19 +1,41 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-30T16:24:56Z",
+ "generated_at": "2026-12-30T17:24:35Z",
  "featured": null,
  "latest_tickers": [
+  "MU",
   "PDD",
   "DRI",
   "TEAM",
   "SPY",
   "NVDA",
-  "MU",
   "SPCX",
   "AMD"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/micron-mu-wallstreetbets-mentions-211",
+   "title": "Micron mentions on WallStreetBets more than tripled to 211 in a day.",
+   "subtitle": "Micron Technology (MU) went from 62 mentions to 211 on r/wallstreetbets, a 3.4x jump in the rolling 24-hour count.",
+   "tags": [
+    "Reddit WSB",
+    "WSB Trending",
+    "MU"
+   ],
+   "category": "Reddit WSB",
+   "tickers": [
+    "MU"
+   ],
+   "signal": "Attention spike",
+   "impact_score": 30,
+   "impact_reason": "attention spike",
+   "search_text": "Micron mentions on WallStreetBets more than tripled to 211 in a day. MU Micron Technology",
+   "reviewed_at": "2026-12-30T15:27:46Z",
+   "published_at": "2026-12-30T16:37:00Z",
+   "published_at_et": "Dec. 30, 2026, 11:37 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/ametek-speranza-sold-7670-shares-same-day-exercise",
    "title": "Emanuela Speranza exercised 7,670 Ametek options and sold 7,670 shares the same day.",
