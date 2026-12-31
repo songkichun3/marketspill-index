@@ -1,7 +1,7 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-31T13:24:24Z",
+ "generated_at": "2026-12-31T14:21:17Z",
  "featured": null,
  "latest_tickers": [
   "COP",
@@ -14,6 +14,28 @@
   "NVDA"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/petrobras-director-fund-sold-500000-shares-be54",
+   "title": "A Petrobras director's fund sold 500,000 shares. It still holds 221.6 million.",
+   "subtitle": "Jose Joao Abdalla Filho's Dinamica Energia fund sold 500,000 Petrobras (PBR) shares on Dec. 28 for $4.12 million, at a weighted average of $8.24.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales",
+    "PBR"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "PBR"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 55,
+   "impact_reason": "discretionary sale of $4,120,000",
+   "search_text": "A Petrobras director's fund sold 500,000 shares. It still holds 221.6 million. PBR PETROBRAS - PETROLEO BRASILEIRO SA Jose Joao Abdalla Filho",
+   "reviewed_at": "2026-12-31T12:29:24Z",
+   "published_at": "2026-12-31T13:36:00Z",
+   "published_at_et": "Dec. 31, 2026, 8:36 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/conocophillips-director-leach-sold-23132-shares-same-day-filing",
    "title": "A ConocoPhillips director sold 23,132 shares, 5.8% of his stake, and filed the same day.",
