@@ -1,19 +1,62 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-31T11:28:47Z",
+ "generated_at": "2026-12-31T12:29:24Z",
  "featured": null,
  "latest_tickers": [
+  "COP",
   "ABNB",
   "MU",
   "PDD",
   "DRI",
   "TEAM",
   "SPY",
-  "NVDA",
-  "SPCX"
+  "NVDA"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/conocophillips-director-leach-sold-23132-shares-same-day-filing",
+   "title": "A ConocoPhillips director sold 23,132 shares, 5.8% of his stake, and filed the same day.",
+   "subtitle": "Timothy A. Leach sold about $3.22 million of ConocoPhillips (COP) stock on Dec. 30 and still holds 376,760 shares.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "COP"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 55,
+   "impact_reason": "discretionary sale of $3,222,549",
+   "search_text": "A ConocoPhillips director sold 23,132 shares, 5.8% of his stake, and filed the same day. COP CONOCOPHILLIPS Timothy A. Leach",
+   "reviewed_at": "2026-12-31T11:28:47Z",
+   "published_at": "2026-12-31T12:56:30Z",
+   "published_at_et": "Dec. 31, 2026, 7:56 a.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/baker-bros-kymera-kymr-insider-buy-131460-shares",
+   "title": "Baker Bros. Advisors added 131,460 Kymera shares, a 1% top-up on 12.8 million held.",
+   "subtitle": "The fund adviser paid $19,999,862.64 for Kymera Therapeutics (KYMR) stock over Dec. 28 and 29, at per-lot weighted average prices between $150.4858 and $152.8184.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys",
+    "KYMR"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "KYMR"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 70,
+   "impact_reason": "open-market buy of $19,999,863",
+   "search_text": "Baker Bros. Advisors added 131,460 Kymera shares, a 1% top-up on 12.8 million held. KYMR Kymera Therapeutics, Inc. BAKER BROS. ADVISORS LP",
+   "reviewed_at": "2026-12-31T11:27:00Z",
+   "published_at": "2026-12-31T12:37:00Z",
+   "published_at_et": "Dec. 31, 2026, 7:37 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/airbnb-chesky-planned-sale-208219-shares",
    "title": "Brian Chesky sold 208,219 Airbnb shares, a 1.9% trim, under an August plan.",
