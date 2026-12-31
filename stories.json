@@ -1,19 +1,41 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2026-12-31T03:26:53Z",
+ "generated_at": "2026-12-31T06:24:33Z",
  "featured": null,
  "latest_tickers": [
+  "ABNB",
   "MU",
   "PDD",
   "DRI",
   "TEAM",
   "SPY",
   "NVDA",
-  "SPCX",
-  "AMD"
+  "SPCX"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/airbnb-chesky-planned-sale-208219-shares",
+   "title": "Brian Chesky sold 208,219 Airbnb shares, a 1.9% trim, under an August plan.",
+   "subtitle": "The Airbnb (ABNB) CEO sold about $37.9 million of Class A stock on Dec. 28 and Dec. 29; the Form 4 reached the SEC one business day later.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales",
+    "ABNB"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "ABNB"
+   ],
+   "signal": "Planned sale (10b5-1)",
+   "impact_score": 40,
+   "impact_reason": "planned sale",
+   "search_text": "Brian Chesky sold 208,219 Airbnb shares, a 1.9% trim, under an August plan. ABNB Airbnb, Inc. Brian Chesky",
+   "reviewed_at": "2026-12-31T03:26:53Z",
+   "published_at": "2026-12-31T04:36:00Z",
+   "published_at_et": "Dec. 30, 2026, 11:36 p.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/micron-mu-wallstreetbets-mentions-211",
    "title": "Micron mentions on WallStreetBets more than tripled to 211 in a day.",
