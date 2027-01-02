@@ -1,19 +1,134 @@
 {
  "version": 1,
  "scope": "Published MarketSpill stories",
- "generated_at": "2027-01-02T07:38:06Z",
- "featured": null,
+ "generated_at": "2027-01-02T12:06:26Z",
+ "featured": {
+  "url": "https://www.marketspill.com/p/rep-cleo-fields-nvidia-sale-47-buys-52-days",
+  "title": "Rep. Cleo Fields sold Nvidia in three accounts. The report arrived 52 days later.",
+  "subtitle": "The House report, filed Dec. 31, lists three Nvidia (NVDA) sales on Nov. 9 worth at least $7 million combined and 47 buys across 14 tickers through Dec. 10.",
+  "tags": [
+   "Congress",
+   "Policy Watch",
+   "NVDA",
+   "ANT",
+   "AAPL"
+  ],
+  "category": "Congress",
+  "tickers": [
+   "NVDA",
+   "ANT",
+   "AAPL",
+   "AMD",
+   "GOOG",
+   "GOOGL",
+   "SPCX",
+   "NFLX",
+   "MSFT",
+   "MU",
+   "AMZN",
+   "INTC",
+   "LULU",
+   "TSM"
+  ],
+  "signal": "Mixed buys and sales",
+  "impact_score": 100,
+  "impact_reason": "filed 52 days after the trade",
+  "search_text": "Rep. Cleo Fields sold Nvidia in three accounts. The report arrived 52 days later. NVDA ANT AAPL AMD GOOG GOOGL SPCX NFLX MSFT MU AMZN INTC LULU TSM Cleo Fields",
+  "reviewed_at": "2027-01-02T12:01:36Z",
+  "published_at": "2027-01-02T12:02:33Z",
+  "published_at_et": "Jan. 2, 2027, 7:02 a.m. ET",
+  "updated_at": null
+ },
  "latest_tickers": [
-  "TEAM",
-  "MU",
-  "COP",
-  "ABNB",
-  "PDD",
-  "DRI",
-  "SPY",
-  "NVDA"
+  "NVDA",
+  "ANT",
+  "AAPL",
+  "AMD",
+  "GOOG",
+  "GOOGL",
+  "SPCX",
+  "NFLX"
  ],
  "stories": [
+  {
+   "url": "https://www.marketspill.com/p/braze-director-agrawal-trust-sold-304120-shares",
+   "title": "A trust tied to Braze director Neeraj Agrawal sold 304,120 shares over two days.",
+   "subtitle": "The two sales brought in about $14.2 million of Braze (BRZE) stock at weighted average prices of $46.66 and $46.70, a 5.8% trim of the 5,218,934 shares reported before the trade.",
+   "tags": [
+    "SEC Insiders",
+    "Executive Sales"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "BRZE"
+   ],
+   "signal": "Discretionary sale",
+   "impact_score": 65,
+   "impact_reason": "discretionary sale of $14,194,854",
+   "search_text": "A trust tied to Braze director Neeraj Agrawal sold 304,120 shares over two days. BRZE Braze, Inc. Neeraj Agrawal",
+   "reviewed_at": "2027-01-02T12:06:26Z",
+   "published_at": "2027-01-02T12:07:23Z",
+   "published_at_et": "Jan. 2, 2027, 7:07 a.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/sterling-infrastructure-director-rose-1000-share-buy",
+   "title": "152.9% of his prior stake: a Sterling Infrastructure director bought 1,000 shares.",
+   "subtitle": "Director B. Andrew Rose paid $296,606.80 for 1,000 Sterling Infrastructure (STRL) shares on Dec. 23, in a report filed three business days later, past the two-business-day deadline.",
+   "tags": [
+    "SEC Insiders",
+    "Insider Buys"
+   ],
+   "category": "SEC Insiders",
+   "tickers": [
+    "STRL"
+   ],
+   "signal": "Discretionary buy",
+   "impact_score": 60,
+   "impact_reason": "open-market buy of $296,607",
+   "search_text": "152.9% of his prior stake: a Sterling Infrastructure director bought 1,000 shares. STRL STERLING INFRASTRUCTURE, INC. B. Andrew Rose",
+   "reviewed_at": "2027-01-02T12:03:54Z",
+   "published_at": "2027-01-02T12:04:51Z",
+   "published_at_et": "Jan. 2, 2027, 7:04 a.m. ET",
+   "updated_at": null
+  },
+  {
+   "url": "https://www.marketspill.com/p/rep-cleo-fields-nvidia-sale-47-buys-52-days",
+   "title": "Rep. Cleo Fields sold Nvidia in three accounts. The report arrived 52 days later.",
+   "subtitle": "The House report, filed Dec. 31, lists three Nvidia (NVDA) sales on Nov. 9 worth at least $7 million combined and 47 buys across 14 tickers through Dec. 10.",
+   "tags": [
+    "Congress",
+    "Policy Watch",
+    "NVDA",
+    "ANT",
+    "AAPL"
+   ],
+   "category": "Congress",
+   "tickers": [
+    "NVDA",
+    "ANT",
+    "AAPL",
+    "AMD",
+    "GOOG",
+    "GOOGL",
+    "SPCX",
+    "NFLX",
+    "MSFT",
+    "MU",
+    "AMZN",
+    "INTC",
+    "LULU",
+    "TSM"
+   ],
+   "signal": "Mixed buys and sales",
+   "impact_score": 100,
+   "impact_reason": "filed 52 days after the trade",
+   "search_text": "Rep. Cleo Fields sold Nvidia in three accounts. The report arrived 52 days later. NVDA ANT AAPL AMD GOOG GOOGL SPCX NFLX MSFT MU AMZN INTC LULU TSM Cleo Fields",
+   "reviewed_at": "2027-01-02T12:01:36Z",
+   "published_at": "2027-01-02T12:02:33Z",
+   "published_at_et": "Jan. 2, 2027, 7:02 a.m. ET",
+   "updated_at": null
+  },
   {
    "url": "https://www.marketspill.com/p/surgery-partners-cfo-doherty-sold-39647-shares-tax-withholding",
    "title": "Surgery Partners' CFO sold 39,647 shares. The footnote says it covered taxes.",
@@ -26,14 +141,14 @@
    "tickers": [
     "SGRY"
    ],
-   "signal": "Discretionary sale",
-   "impact_score": 55,
-   "impact_reason": "discretionary sale of $1,096,121",
+   "signal": "Tax sale (sell-to-cover)",
+   "impact_score": 40,
+   "impact_reason": "planned sale",
    "search_text": "Surgery Partners' CFO sold 39,647 shares. The footnote says it covered taxes. SGRY Surgery Partners, Inc. David T. Doherty",
    "reviewed_at": "2027-01-01T11:28:14Z",
    "published_at": "2027-01-01T12:56:00Z",
    "published_at_et": "Jan. 1, 2027, 7:56 a.m. ET",
-   "updated_at": null
+   "updated_at": "2027-01-02T11:47:21Z"
   },
   {
    "url": "https://www.marketspill.com/p/nesr-director-al-nowais-bought-468453-shares",
@@ -1330,14 +1445,14 @@
    "tickers": [
     "VIA"
    ],
-   "signal": "Discretionary sale",
-   "impact_score": 55,
-   "impact_reason": "discretionary sale of $2,226,480",
+   "signal": "Tax sale (sell-to-cover)",
+   "impact_score": 40,
+   "impact_reason": "planned sale",
    "search_text": "Via's CEO sold 58,607 shares for $2.2 million. The footnote says it covered taxes. VIA Via Transportation, Inc. Daniel Ramot",
    "reviewed_at": "2026-12-20T00:53:57Z",
    "published_at": "2026-12-20T01:58:00Z",
    "published_at_et": "Dec. 19, 2026, 8:58 p.m. ET",
-   "updated_at": null
+   "updated_at": "2027-01-02T11:47:21Z"
   },
   {
    "url": "https://www.marketspill.com/p/x-energy-ceo-sold-350000-shares-home-purchase",
@@ -1657,14 +1772,14 @@
    "tickers": [
     "BE"
    ],
-   "signal": "Discretionary sale",
-   "impact_score": 55,
-   "impact_reason": "discretionary sale of $1,511,250",
+   "signal": "Tax sale (sell-to-cover)",
+   "impact_score": 40,
+   "impact_reason": "planned sale",
    "search_text": "Bloom Energy's accounting chief sold 8,036 shares. The footnote says it was for taxes. BE Bloom Energy Corp Maciej Kurzymski",
    "reviewed_at": "2026-12-18T03:27:07Z",
    "published_at": "2026-12-18T04:35:26Z",
    "published_at_et": "Dec. 17, 2026, 11:35 p.m. ET",
-   "updated_at": null
+   "updated_at": "2027-01-02T11:47:21Z"
   },
   {
    "url": "https://www.marketspill.com/p/mbx-biosciences-ceo-hoerter-sold-15000-shares-trust",
@@ -2391,14 +2506,14 @@
    "tickers": [
     "APO"
    ],
-   "signal": "Discretionary sale",
-   "impact_score": 55,
-   "impact_reason": "discretionary sale of $6,262,123",
+   "signal": "Tax sale (sell-to-cover)",
+   "impact_score": 40,
+   "impact_reason": "planned sale",
    "search_text": "Apollo director Belardi sold 52,809 shares to cover an option exercise and taxes. APO Apollo Global Management, Inc. James Richard Belardi",
    "reviewed_at": "2026-12-12T01:28:53Z",
    "published_at": "2026-12-12T02:55:00Z",
    "published_at_et": "Dec. 11, 2026, 9:55 p.m. ET",
-   "updated_at": null
+   "updated_at": "2027-01-02T11:47:21Z"
   },
   {
    "url": "https://www.marketspill.com/p/rep-david-taylor-att-sales-jp-morgan-buys-two-accounts",
@@ -3067,14 +3182,14 @@
    "tickers": [
     "SLS"
    ],
-   "signal": "Discretionary sale",
-   "impact_score": 55,
-   "impact_reason": "discretionary sale of $3,542,923",
+   "signal": "Tax sale (sell-to-cover)",
+   "impact_score": 40,
+   "impact_reason": "planned sale",
    "search_text": "SELLAS's CEO sold 221,217 shares. The footnote calls it a sell-to-cover for taxes. SLS SELLAS Life Sciences Group, Inc. Angelos M. Stergiou",
    "reviewed_at": "2026-12-05T13:17:02Z",
    "published_at": "2026-12-05T13:56:00Z",
    "published_at_et": "Dec. 5, 2026, 8:56 a.m. ET",
-   "updated_at": null
+   "updated_at": "2027-01-02T11:47:21Z"
   },
   {
    "url": "https://www.marketspill.com/p/chime-chym-ryan-king-planned-sale-357579-shares",
@@ -4152,14 +4267,14 @@
    "tickers": [
     "DASH"
    ],
-   "signal": "Discretionary sale",
-   "impact_score": 55,
-   "impact_reason": "discretionary sale of $3,028,840",
+   "signal": "Tax sale (sell-to-cover)",
+   "impact_score": 40,
+   "impact_reason": "planned sale",
    "search_text": "DoorDash's CFO sold 19,261 shares for about $3 million. The footnote says it covered taxes. DASH DoorDash, Inc. Inukonda Ravi",
    "reviewed_at": "2026-11-24T21:26:20Z",
    "published_at": "2026-11-24T23:25:34Z",
    "published_at_et": "Nov. 24, 2026, 6:25 p.m. ET",
-   "updated_at": null
+   "updated_at": "2027-01-02T11:47:21Z"
   },
   {
    "url": "https://www.marketspill.com/p/hageman-169-spousal-trades-313-day-lag",
@@ -4707,14 +4822,14 @@
    "tickers": [
     "CBRS"
    ],
-   "signal": "Discretionary sale",
-   "impact_score": 55,
-   "impact_reason": "discretionary sale of $1,771,117",
+   "signal": "Tax sale (sell-to-cover)",
+   "impact_score": 40,
+   "impact_reason": "planned sale",
    "search_text": "Cerebras' COO sold 18,201 shares, all his Class A. The footnote says it was for taxes. CBRS Cerebras Systems Inc. Mallick Dhiraj",
    "reviewed_at": "2026-11-21T00:50:33Z",
    "published_at": "2026-11-21T03:25:59Z",
    "published_at_et": "Nov. 20, 2026, 10:25 p.m. ET",
-   "updated_at": null
+   "updated_at": "2027-01-02T11:47:21Z"
   },
   {
    "url": "https://www.marketspill.com/p/snowflake-dageville-planned-sale-50000-shares",
