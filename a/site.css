@@ -65,6 +65,7 @@ td.n,th.n{text-align:right;padding-right:34px}
 .letter p{max-width:56ch;color:#d9d5cb;margin-top:8px}
 .btn{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;background:var(--amber);color:var(--ink);font-weight:700;text-decoration:none}
 .btn:hover{background:#fff}
+.join{display:flex;flex-wrap:wrap;gap:8px}.join input{height:50px;min-width:240px;flex:1;border:2px solid #fff;background:#fff;padding:0 14px;font:inherit;border-radius:0}.join .btn{border:0;font:700 16px/1 "Schibsted Grotesk",sans-serif;cursor:pointer}
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:3px solid var(--ink);margin-top:20px}
 .facts div{padding:14px 18px 4px 0}.facts div+div{border-left:1px solid var(--line);padding-left:18px}
 .facts b{display:block;font-size:clamp(21px,2.9vw,33px);font-weight:800;line-height:1.1;letter-spacing:-.02em}
